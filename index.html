@@ -186,7 +186,7 @@ th:first-child,td:first-child{text-align:left}
 th{font-weight:600;color:var(--muted);font-size:.85rem}
 td.neg{color:var(--alert)} td.pos{color:var(--ok)}
 .report-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;border-bottom:3px solid var(--ink);padding-bottom:12px;margin-bottom:16px}
-.report-head h2{margin:0}
+.report-head h2{margin:0}.report-head .btn{font-size:.9rem;padding:8px 12px;white-space:nowrap}
 .meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px 18px;margin-bottom:20px}
 .meta div span{display:block;color:var(--muted);font-size:.85rem}
 .meta div b{font-weight:600}
@@ -206,6 +206,70 @@ td.neg{color:var(--alert)} td.pos{color:var(--ok)}
   .toast{display:none!important}
   .tk th,.tk td{font-size:11pt}.tbl{overflow:visible}}
 #tkCab{display:none;margin-bottom:12px}
+/* ===== layout v2 ===== */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:16px}
+.card-h{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:4px}
+.card-t{font:600 1.35rem/1.2 var(--cond);margin:0}
+.card .sub{margin-bottom:8px}
+.chart-svg{width:100%;height:auto;display:block;margin-top:4px}
+.card .legend{padding:2px 0 4px}
+.card .silo{border:0;padding:0;margin:6px 0 12px;background:none}
+.card .ajuste{margin:0}
+.card .cn h3{font:600 1.1rem var(--cond)}
+.hoje-top .verdict{font-size:clamp(1.6rem,5.6vw,2.3rem)}
+.hoje-top .sub{margin-bottom:12px}
+.kpis-top{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 16px}
+.kpis-top .kpi{padding:10px;min-width:0}.kpis-top .kpi b{font-size:1.3rem;white-space:nowrap}.kpis-top .kpi b i{font-style:normal;font-size:.68em;font-weight:500;color:var(--muted)}.kpis-top .kpi span{font-size:.74rem}.kpis-top .kpi small{font-size:.72rem}
+@media (min-width:600px){.kpis-top{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.aval-card{padding:0}
+.aval-card .aval{border:0;margin:0;padding:0 16px 14px;background:none}
+.aval-card .aval .aval-top{display:none}
+.card-sum .card-t{font-size:1.2rem}.card-sum{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 16px;cursor:pointer;list-style:none;min-height:52px}
+.card-sum::-webkit-details-marker{display:none}
+.card-sum::after{content:"▾";color:var(--muted);margin-left:auto;transition:transform .15s}
+details[open]>.card-sum::after{transform:rotate(180deg)}
+.card-sum .pill{margin-left:auto}
+.acoes{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-start}
+.menu{position:relative}
+.menu>summary{list-style:none;cursor:pointer;display:inline-block}
+.menu>summary::-webkit-details-marker{display:none}
+.menu>summary::after{content:" ▾"}
+.menu-list{position:absolute;z-index:6;top:calc(100% + 6px);left:0;min-width:260px;background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.14);display:grid;padding:6px}
+.menu-list button{font:500 1rem var(--sans);text-align:left;background:none;border:0;color:var(--ink);padding:12px;border-radius:8px;min-height:44px;cursor:pointer}
+.menu-list button:hover{background:var(--corn-soft)}
+@media (max-width:420px){.menu-list{left:auto;right:0}}
+.hist-silo{border-top:1px solid var(--line);margin-top:10px;padding-top:4px}
+.hist-silo summary{cursor:pointer;font-weight:600;font-size:.92rem;min-height:44px;display:flex;align-items:center;color:var(--muted)}
+.subnav{display:flex;gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:4px;margin:0 0 18px}
+.subnav button{flex:1;font:600 .92rem var(--sans);border:0;background:none;color:var(--muted);padding:10px 6px;border-radius:9px;min-height:44px;cursor:pointer}
+.subnav button[aria-selected="true"]{background:var(--ink);color:var(--bg)}
+.arqbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:var(--corn-soft);border:2px solid var(--corn);border-radius:12px;padding:12px 14px;margin:0 0 16px}
+.arqbar b{display:block;font:600 1.15rem var(--cond)}.arqbar span{display:block;color:var(--muted);font-size:.85rem}
+.arqbar .btn{padding:10px 14px;font-size:.95rem}
+body.arq nav{border-bottom-color:var(--corn)}
+.lote-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.lote-card h3{margin:0;font:600 1.25rem var(--cond)}
+.lote-card p{margin:2px 0 10px;color:var(--muted);font-size:.88rem}
+.lote-gs{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
+.lote-gs button{font:600 1rem var(--sans);border:1px solid var(--zinc);background:var(--bg);color:var(--ink);border-radius:10px;padding:10px 8px;min-height:56px;cursor:pointer;text-align:left}
+.lote-gs button small{display:block;font-weight:500;font-size:.74rem;color:var(--muted)}
+.fim-card{border:2px solid var(--corn)}
+.fim-card .cfg-actions{margin-top:10px}
+.cmp{font-size:.88rem;min-width:0}.cmp th,.cmp td{padding:8px 5px}.cmp td:first-child{white-space:normal}
+.cmp tr.dif td{background:color-mix(in srgb,var(--alert) 9%,transparent)}
+.cmp .dica{display:block;color:var(--muted);font-size:.78rem;font-weight:400;line-height:1.35;margin-top:2px}
+.ok-txt{color:var(--ok);font-weight:600}.al-txt{color:var(--alert);font-weight:600}
+body.arq #addGalpao,body.arq [data-del],body.arq #encTitle,body.arq #encInfo,body.arq #encOpen,body.arq #encForm,body.arq .backup,body.arq #abateForm,body.arq #histFin{display:none!important}
+#histFin,h2:has(+ #histFin){display:none!important}
+body.arq #relLotes{display:none!important}
+.lotes-tit{margin-top:34px;padding-top:18px;border-top:3px solid var(--ink)}
+.lote-card summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;align-items:center}
+.lote-card summary::-webkit-details-marker{display:none}
+.lote-card summary::after{content:"Abrir ▾";font:600 .85rem var(--sans);color:var(--muted);grid-row:1/3;grid-column:2}
+.lote-card[open] summary::after{content:"Fechar ▴"}
+.lote-card summary p{margin:0}
+.lote-in{margin-top:12px;display:grid;gap:12px}
+.lote-res{font-size:.84rem}
 </style>
 </head>
 <body>
@@ -243,32 +307,38 @@ td.neg{color:var(--alert)} td.pos{color:var(--ok)}
   </nav>
   <div class="adminbar" id="adminBar" hidden><label for="clienteSel">Cliente</label><select class="gsel" id="clienteSel" style="max-width:70vw"></select></div>
   <div id="licenca"></div>
+  <div class="arqbar" id="arqBar" hidden><div><b id="arqTit"></b><span id="arqSub"></span></div><button class="btn" type="button" id="arqSair">Voltar ao lote atual</button></div>
 
   <section id="tab-hoje">
-    <p class="verdict" id="verdict"></p>
-    <p class="sub" id="verdict-sub"></p>
-    <div class="aval" id="avaliacao"></div>
-    <div class="chart">
+    <div class="hoje-top">
+      <p class="verdict" id="verdict"></p>
+      <p class="sub" id="verdict-sub"></p>
+    </div>
+    <div class="kpis kpis-top" id="stats"></div>
+    <div id="fimLote"></div>
+    <details class="card aval-card" id="avalCard"><summary class="card-sum"><span class="card-t">Avaliação do lote</span><span id="avalPill"></span></summary><div class="aval" id="avaliacao"></div></details>
+
+    <div class="card">
+      <div class="card-h"><h2 class="card-t">Peso</h2></div>
       <div class="legend"><span><i style="background:var(--corn)"></i>Peso real</span><span><i style="background:var(--zinc)"></i>Padrão da linhagem</span></div>
-      <svg id="weightChart" viewBox="0 0 600 280" role="img" aria-label="Peso real comparado ao padrão da linhagem"></svg>
+      <svg id="weightChart" class="chart-svg" viewBox="0 0 600 280" role="img" aria-label="Peso real comparado ao padrão da linhagem"></svg>
+      <div id="pesoEst"></div>
     </div>
-    <div id="pesoEst"></div>
-    <h2>Consumo de ração por dia</h2>
-    <p class="sub" id="consumoResumo"></p>
-    <div class="chart">
-      <div class="legend"><span><i style="background:var(--corn)"></i>Consumo real</span><span><i style="background:var(--zinc)"></i>Previsto (linhagem × aves vivas)</span></div>
-      <svg id="consumoChart" viewBox="0 0 600 270" role="img" aria-label="Consumo real de ração por dia comparado ao previsto pela linhagem"></svg>
-    </div>
-    <div id="consumoNum"></div>
-    <h2>Consumo de água por dia</h2>
-    <p class="sub" id="aguaResumo"></p>
-    <div class="chart">
-      <div class="legend"><span><i style="background:#2B8BD0"></i>Consumo real</span><span><i style="background:var(--zinc)"></i>Esperado (ração prevista × relação água)</span></div>
-      <svg id="aguaChart" viewBox="0 0 600 270" role="img" aria-label="Consumo real de água por dia comparado ao esperado"></svg>
-    </div>
-    <div class="silo" id="siloPanel"></div>
-    <div class="ajuste" id="ajusteBox">
-      <div class="cfg-actions"><button class="btn" type="button" id="ajAbrir">Ajustar estoque do silo</button><button class="btn ghost" type="button" id="ctAbrir">Calcular ração até o corte</button><button class="btn ghost" type="button" id="rcAbrir">Registrar corte da ração</button><button class="btn ghost" type="button" id="tfAbrir">Transferir ração</button></div>
+
+    <div class="card">
+      <div class="card-h"><h2 class="card-t">Silo</h2></div>
+      <div class="silo" id="siloPanel"></div>
+      <div class="ajuste" id="ajusteBox">
+        <div class="acoes">
+          <button class="btn" type="button" id="ajAbrir">Ajustar estoque</button>
+          <details class="menu" id="siloMenu"><summary class="btn ghost">Mais ações</summary>
+            <div class="menu-list">
+              <button type="button" id="ctAbrir">Calcular ração até o corte</button>
+              <button type="button" id="rcAbrir">Registrar corte da ração</button>
+              <button type="button" id="tfAbrir">Transferir ração para outro galpão</button>
+            </div>
+          </details>
+        </div>
       <form id="ajForm" hidden>
         <p class="sub" style="margin:0">Informe quanto de ração tem no silo. O app calcula o consumo real desde o último ajuste e atualiza o consumo diário e o gráfico.</p>
         <div class="two">
@@ -304,21 +374,40 @@ td.neg{color:var(--alert)} td.pos{color:var(--ok)}
         <label>Hora<input id="tfHora" type="time" required value="08:00"></label>
         <div class="cfg-actions"><button class="btn" type="submit">Salvar transferência</button><button class="btn ghost" type="button" id="tfCancel">Cancelar</button></div>
       </form>
-      <div id="tfLista"></div>
-      <div id="rcLista"></div>
-      <div id="ajLista"></div>
+        <details class="hist-silo" id="histSilo"><summary>Histórico do silo: ajustes, cortes e transferências</summary>
+          <div id="tfLista"></div>
+          <div id="ajLista"></div>
+        </details>
+        <div id="rcLista"></div>
+      </div>
     </div>
-    <div class="grid" id="stats"></div>
-    <h2>Mortalidade e eliminação por dia</h2>
-    <p class="sub" id="mortResumo"></p>
-    <div class="chart">
+
+    <div class="card">
+      <div class="card-h"><h2 class="card-t">Consumo de ração</h2></div>
+      <p class="sub" id="consumoResumo"></p>
+      <div class="legend"><span><i style="background:var(--corn)"></i>Consumo real</span><span><i style="background:var(--zinc)"></i>Previsto (linhagem × aves vivas)</span></div>
+      <svg id="consumoChart" class="chart-svg" viewBox="0 0 600 270" role="img" aria-label="Consumo real de ração por dia comparado ao previsto pela linhagem"></svg>
+      <div id="consumoNum"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-h"><h2 class="card-t">Água</h2></div>
+      <p class="sub" id="aguaResumo"></p>
+      <div class="legend"><span><i style="background:#2B8BD0"></i>Consumo real</span><span><i style="background:var(--zinc)"></i>Esperado (ração prevista × relação água)</span></div>
+      <svg id="aguaChart" class="chart-svg" viewBox="0 0 600 270" role="img" aria-label="Consumo real de água por dia comparado ao esperado"></svg>
+    </div>
+
+    <div class="card">
+      <div class="card-h"><h2 class="card-t">Mortalidade e eliminação</h2></div>
+      <p class="sub" id="mortResumo"></p>
       <div class="legend"><span><i style="background:var(--corn)"></i>Mortalidade</span><span><i style="background:var(--alert)"></i>Eliminação</span></div>
-      <svg id="mortChart" viewBox="0 0 600 190" role="img" aria-label="Mortalidade e eliminação por dia"></svg>
+      <svg id="mortChart" class="chart-svg" viewBox="0 0 600 190" role="img" aria-label="Mortalidade e eliminação por dia"></svg>
     </div>
   </section>
 
   <section id="tab-lancar" hidden>
     <h2 id="lancarTitle" style="margin-top:0"></h2>
+    <p class="sub" id="lancarFim" hidden></p>
     <div class="editbar" id="editBar" hidden><span id="editTxt"></span><button class="sbtn" type="button" id="editCancel">Cancelar edição</button></div>
     <form id="form">
       <div class="two"><label>Aves mortas hoje<input id="fMort" type="number" inputmode="numeric" min="0" required></label><label>Aves eliminadas hoje<input id="fElim" type="number" inputmode="numeric" min="0" value="0"></label></div>
@@ -440,6 +529,7 @@ td.neg{color:var(--alert)} td.pos{color:var(--ok)}
       <button class="btn ghost" type="button" id="exportBtn" hidden>Salvar cópia dos dados</button>
       <label class="btn ghost file-btn">Restaurar uma cópia<input type="file" id="importInput" accept=".json,application/json"></label>
     </div>
+    <p class="sub" style="font-size:.78rem;margin:8px 0 0">Versão do app: 03/11/2026 (lotes anteriores)</p>
     <p class="sub" id="acessoInfo" style="margin-top:18px"></p>
     <div id="adminPanel" hidden>
       <h2>Acessos dos clientes</h2>
@@ -462,6 +552,8 @@ td.neg{color:var(--alert)} td.pos{color:var(--ok)}
   </section>
 
   <section id="tab-relatorio" hidden>
+    <div class="subnav no-print" role="tablist" id="relNav"><button type="button" data-rel="galpao" aria-selected="true">Galpão</button><button type="button" data-rel="fazenda" aria-selected="false">Fazenda</button></div>
+    <div id="relGalpao">
     <div class="report-head">
       <div><h2>Relatório de desempenho</h2><div class="sub" id="repSub" style="margin:0"></div></div>
       <button class="btn ghost no-print" id="printBtn">Gerar PDF do relatório</button>
@@ -484,14 +576,15 @@ td.neg{color:var(--alert)} td.pos{color:var(--ok)}
       <div class="cfg-actions"><button class="btn" type="submit">Salvar data do abate</button><button class="btn ghost" type="button" id="abLimpar">Voltar ao padrão (42 dias)</button></div>
     </form>
     <p class="sub" id="abInfo"></p>
-    <h3>Peso de saída informado pela integradora</h3>
-    <div class="pi-box" id="piBox"></div>
     <div class="tbl"><table id="projTable"></table></div>
     <div id="repNotes"></div>
     <h3>Conclusão</h3>
     <p id="repConc"></p>
-    <h3>Lotes anteriores deste galpão</h3>
-    <div id="histTec"></div>
+    <h3 id="fechTit">Fechamento da integradora</h3>
+    <div class="pi-box" id="piBox"></div>
+    <div id="histTec" hidden></div>
+    </div>
+    <div id="relFazenda" hidden>
     <div id="zooSec">
       <div id="zooCab" style="display:none"></div>
       <h2>Resumo zootécnico da fazenda</h2>
@@ -505,6 +598,17 @@ td.neg{color:var(--alert)} td.pos{color:var(--ok)}
       <p class="sub" style="margin-top:-4px">Todas as cargas recebidas nos lotes atuais de todos os galpões.</p>
       <div class="cfg-actions no-print" style="margin-bottom:14px"><button class="btn ghost" type="button" id="tkPrint">Gerar PDF só dos tickets</button><button class="btn ghost" type="button" id="tkCsv">Baixar planilha</button></div>
       <div id="ticketsRel"></div>
+    </div>
+    </div>
+    <div id="relLotes" class="no-print">
+      <h2 class="lotes-tit">Lotes anteriores</h2>
+      <p class="sub" style="margin-top:-4px">Toque no lote para ver os galpões. Tocando no galpão, o app inteiro abre naquele lote.</p>
+      <div id="lotesLista"></div>
+    </div>
+    <div id="fazSec" hidden>
+      <h2>Relatório geral do lote</h2>
+      <select id="fazPer" hidden></select><button type="button" id="fazPdf" hidden></button><button type="button" id="fazCsv" hidden></button>
+      <div id="fazRel"></div>
     </div>
     <p class="foot">AviControle, acompanhamento de lotes de frango de corte. Projeções baseadas no ritmo real do lote e na curva padrão da linhagem; servem de apoio e não substituem a avaliação técnica no galpão.</p>
   </section>
@@ -568,7 +672,8 @@ const G={granja:"Granja Boa Vista"};
 const GALPOES=[{L,S,SILO,hist:[]}];let cur=0,cfgIdx=0;
 function useGalpao(i){cur=i;({L,S,SILO}=GALPOES[i]);padrao=PADROES[L.linhagem]}
 let FB=null,alvoUid=null,loaded=false,lastJs="",saveTimer=null,pend=null,saveChain=Promise.resolve(),souAdmin=false;
-const snapshot=()=>JSON.stringify({G,cur,gastoId,galpoes:GALPOES.map(g=>({L:{...g.L,alojamento:isoD(g.L.alojamento)},S:g.S,SILO:g.SILO,hist:g.hist||[]}))});
+let ARQ=null;
+const snapshot=()=>{if(ARQ)sincronizaArquivo();const GG=ARQ?ARQ.real:GALPOES;return JSON.stringify({G,cur:ARQ?ARQ.curReal:cur,gastoId,galpoes:GG.map(g=>({L:{...g.L,alojamento:isoD(g.L.alojamento)},S:g.S,SILO:g.SILO,hist:g.hist||[],camas:g.camas||[]}))})};
 function save(){
   if(!loaded||!alvoUid)return;
   const js=snapshot();if(js===lastJs)return;lastJs=js;
@@ -673,7 +778,7 @@ function estoqueAgoraDe(g){
   for(let i=dRef;i<n;i++)kg+=+dias[i].carga||0;
   transfDe(S2).forEach(x=>{if(x.ts>t0)kg+=+x.kg||0});
   const vivDia=d=>{let p=0;for(let i=0;i<Math.min(d-1,n);i++)p+=(dias[i].mort||0)+(dias[i].elim||0);return Math.max(1,(L2.alojadas||1)-p)};
-  const agora=Date.now(),r=S2.ritmo||1;let t=Math.max(t0,A),guarda=0;
+  const agora=L2.saida&&L2.saida.data?Math.min(Date.now(),saidaTs(L2)):Date.now(),r=S2.ritmo||1;let t=Math.max(t0,A),guarda=0;
   while(t<agora&&guarda++<120){
     const d=Math.floor((t-A)/DIA)+1,fimDia=A+d*DIA,ate=Math.min(fimDia,agora),f=(ate-t)/DIA;
     kg-=consumoAveLin(L2.linhagem,d)*vivDia(d)/1000*r*Math.max(0,f-jejumMs(S2,t,ate)/DIA);t=ate;
@@ -681,12 +786,15 @@ function estoqueAgoraDe(g){
   return {kg,horas:Math.max(0,(agora-t0)/3600000),desde:t0,aj};
 }
 function estoqueAgora(){return estoqueAgoraDe(GALPOES[cur])}
-function idadeHoje(Lx){const h=new Date();h.setHours(0,0,0,0);const a=new Date(Lx.alojamento);a.setHours(0,0,0,0);return Math.round((h-a)/864e5)}
+function idadeSaida(Lx){if(!Lx||!Lx.saida||!Lx.saida.data)return null;const a=new Date(Lx.alojamento);a.setHours(0,0,0,0);return Math.round((new Date(Lx.saida.data+"T00:00:00")-a)/864e5)}
+const saidaTs=Lx=>new Date(Lx.saida.data+"T00:00:00").getTime();
+function idadeHoje(Lx){const h=new Date();h.setHours(0,0,0,0);const a=new Date(Lx.alojamento);a.setHours(0,0,0,0);const n=Math.round((h-a)/864e5),sd=idadeSaida(Lx);return sd!=null?Math.min(n,sd):n}
 function restore(o){
   if(!o||!Array.isArray(o.galpoes)||!o.galpoes.length)throw new Error("arquivo inválido");
   G.granja=o.G?.granja||"";gastoId=o.gastoId||100;
+  if(ARQ){ARQ=null;document.body.classList.remove("arq")}
   GALPOES.length=0;
-  o.galpoes.forEach(g=>GALPOES.push({L:{...g.L,alojamento:parseD(g.L.alojamento)},S:g.S,SILO:g.SILO,hist:g.hist||[]}));
+  o.galpoes.forEach(g=>GALPOES.push({L:{...g.L,alojamento:parseD(g.L.alojamento)},S:g.S,SILO:g.SILO,hist:g.hist||[],camas:Array.isArray(g.camas)?g.camas:[]}));
   GALPOES.forEach(g=>migraS(g.S));
   useGalpao(Math.min(o.cur||0,GALPOES.length-1));
 }
@@ -735,7 +843,7 @@ const gmd=d=>d?(S.pesos[d]-S.pesos[0])/d:0;
 const consumoMedio=()=>{const c=S.consumos.slice(-7);return c.length?c.reduce((a,b)=>a+b,0)/c.length:0};
 
 const padraoExt=d=>{const ks=Object.keys(padrao).map(Number).sort((a,b)=>a-b),u=ks[ks.length-1],pu=ks[ks.length-2];if(d<=u)return padraoAt(d);const sl=(padrao[u]-padrao[pu])/(u-pu);return padrao[u]+sl*0.92*(d-u)};
-function idadeAbate(){if(L.abatePrev){const a=new Date(L.alojamento);a.setHours(0,0,0,0);const b=new Date(L.abatePrev+"T00:00:00");const n=Math.round((b-a)/864e5);if(n>=S.idade&&n>0&&n<=70)return n}return Math.max(42,S.idade)}
+function idadeAbate(){{const sd=idadeSaida(L);if(sd!=null)return Math.max(sd,1)}if(L.abatePrev){const a=new Date(L.alojamento);a.setHours(0,0,0,0);const b=new Date(L.abatePrev+"T00:00:00");const n=Math.round((b-a)/864e5);if(n>=S.idade&&n>0&&n<=70)return n}return Math.max(42,S.idade)}
 function projection(){
   const d=ultimaPesagem(),p=S.pesos[d],A=idadeAbate();
   const pesoA=p*padraoExt(A)/padraoAt(d);
@@ -819,7 +927,7 @@ function avaliarLote(){
 }
 function renderAvaliacao(){
   const {it,bons,poucos}=avaliarLote(),box=$("avaliacao");
-  if(poucos){box.innerHTML=`<div class="aval-top"><h2>Avaliação do lote</h2></div><p class="sub" style="margin:0">A avaliação aparece a partir do terceiro dia lançado.</p>`;return}
+  if(poucos){box.innerHTML=`<div class="aval-top"><h2>Avaliação do lote</h2></div><p class="sub" style="margin:0">A avaliação aparece a partir do terceiro dia lançado.</p>`;$("avalPill").innerHTML='<span class="pill" style="background:var(--zinc)">Aguardando dados</span>';return}
   const prob=it.filter(x=>x.n!=="ok"),nAl=prob.filter(x=>x.n==="alerta").length;
   const pill=nAl?'<span class="pill alert">Precisa de atenção</span>':prob.length?'<span class="pill warn">Pontos a acompanhar</span>':'<span class="pill ok">Tudo certo</span>';
   const ord={alerta:0,atencao:1,ok:2};
@@ -830,25 +938,27 @@ function renderAvaliacao(){
   });
   if(prob.length&&bons.length)h+=`<p class="aval-ok">Dentro do esperado: ${bons.join(", ")}.</p>`;
   h+=`<p class="aval-nota">Orientações gerais de manejo. Não substituem a avaliação do técnico no galpão.</p>`;
-  box.innerHTML=h;
+  box.innerHTML=h;$("avalPill").innerHTML=pill;
 }
 function renderHoje(){
   $("farm").textContent=G.granja;
   renderAvaliacao();
   const d=ultimaPesagem(),p=S.pesos[d],pd=padraoAt(d),diff=(p/pd-1)*100;
   const txt=Math.abs(diff)<1.5?"no ritmo do padrão":(diff<0?`${nf(Math.abs(diff),1)}% abaixo do padrão`:`${nf(diff,1)}% acima do padrão`);
-  $("verdict").innerHTML=d?`Lote <span class="gap">${txt}</span> ${L.linhagem} aos ${d} dias`:`${L.galpao} alojado, aguardando a primeira pesagem`;
-  $("verdict-sub").textContent=`Peso médio de ${nf(p)} g contra ${nf(pd)} g esperados. ${(()=>{const ih=idadeHoje(L),falta=ih-S.idade;return falta>0?`Hoje o lote está com ${ih} dias. Último lançamento: dia ${S.idade} (${dateAt(S.idade)}); faltam lançar ${falta} ${falta===1?"dia":"dias"}.`:`Hoje o lote está com ${S.idade} dias (${dateAt(S.idade)}).`})()}`;
+  $("verdict").innerHTML=L.saida&&L.saida.data?`${esc(L.galpao)}: aves carregadas com <span class="gap">${idadeSaida(L)} dias</span>`:d?`Lote <span class="gap">${txt}</span> ${L.linhagem} aos ${d} dias`:`${L.galpao} alojado, aguardando a primeira pesagem`;
+  $("verdict-sub").textContent=`Peso médio de ${nf(p)} g contra ${nf(pd)} g esperados. ${(()=>{const ih=idadeHoje(L),falta=ih-S.idade;const sd=idadeSaida(L),pre=sd!=null?`O lote parou aos ${sd} dias (saída em ${fmtData(L.saida.data)}). `:"";return falta>0?`${pre||`Hoje o lote está com ${ih} dias. `} Último lançamento: dia ${S.idade} (${dateAt(S.idade)}); faltam lançar ${falta} ${falta===1?"dia":"dias"}.`:pre||`Hoje o lote está com ${S.idade} dias (${dateAt(S.idade)}).`})()}`;
   drawWeight();renderPesoEst();drawConsumo();renderConsumoNum();drawAgua();drawMort();drawSilo();renderAjustes();
-  const c=conv(d);
+  const c=conv(d),ih=idadeHoje(L),vv=vivas(S.idade),eA=Math.max(0,estoqueAgora().kg),fi=L.fechInteg;
+  const k=(t,b,sm)=>`<div class="kpi"><span>${t}</span><b>${String(b).replace(/ (kg|dias)$/,'<i> $1</i>')}</b><small>${sm}</small></div>`;
   $("stats").innerHTML=[
-    [nf(vivas(S.idade)),"aves vivas"],
-    [nf(vivas(S.idade)/L.alojadas*100,2)+"%","viabilidade"],
-    [c?nf(c,2):"–",`conversão aos ${d} dias`],
-    [iep(d)?nf(iep(d)):"–",`IEP aos ${d} dias`],
-    [d?nf(gmd(d),1)+" g":"–","ganho de peso por dia (média do lote)"],
-    [nf(consumoMedio()),"kg de ração por dia (média 7 dias)"]
-  ].map(([b,s])=>`<div class="stat"><b>${b}</b><span>${s}</span></div>`).join("");
+    k("Idade",`${ih} dias`,L.saida&&L.saida.data?`saída ${fmtData(L.saida.data).slice(0,5)}`:`alojado ${L.alojamento.toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digit"})}`),
+    k("Aves vivas",nf(vv),`viabilidade ${nf(vv/L.alojadas*100,2)}%`),
+    k(fi&&fi.peso?"Peso de saída":"Peso estimado",fi&&fi.peso?nf(fi.peso,3)+" kg":(S.pesos[d]?nf(pesoEstimado(ih)/1000,3)+" kg":"–"),fi&&fi.peso?"informado pela integradora":d?`pesagem ${nf(S.pesos[d])} g aos ${d}d`:"pela curva da linhagem"),
+    k("Conversão",c?nf(c,3):"–",d?`aos ${d} dias`:"após a 1ª pesagem"),
+    k("Silo",nf(Math.round(eA/10)*10)+" kg",L.saida&&L.saida.data?"no dia da saída":corteAtivo(S)?"ração cortada":"estimado agora"),
+    k("Ração por dia",nf(consumoMedio())+" kg","média de 7 dias")
+  ].join("");
+  renderFimLote();
 }
 
 function consumoSeries(){
@@ -970,8 +1080,9 @@ function drawSilo(){
   const ajs=(S.ajustes||[]).slice().sort((a,b)=>b.dia-a.dia||(b.ts||0)-(a.ts||0)),ua=ajs[0];
   const leitTxt=ua?`Último ajuste do estoque: ${nf(ua.kg)} kg em ${dateAt(ua.dia)}${ua.ts?" às "+new Date(ua.ts).toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"}):""}. Desde então o estoque é estimado pelo ritmo real do lote.`:"Ainda não há ajuste do estoque: o estoque é estimado pelas cargas e pelo consumo esperado da linhagem. Use o botão Ajustar estoque para conferir.";
   const cA=corteAtivo(S);
-  const st=cA?(EA.kg>=50?["warn","Sobra no silo"]:["ok","Sem sobra"]):dias<=0?["alert","Pedir hoje"]:dias<2?["warn","Pedir em breve"]:["ok","Estoque tranquilo"];
-  const quando=cA?"Ração cortada para o abate":!isFinite(dias)?"Sem consumo lançado ainda":dias<=0?"Estoque no ponto de pedido":dias<1?"Pedir ração hoje":dias<2?"Pedir ração amanhã":`Pedir ração em ${Math.floor(dias)} dias`;
+  const st=L.saida&&L.saida.data?["ok",ARQ?"Lote encerrado":"Aguardando fechamento"]:cA?(EA.kg>=50?["warn","Sobra no silo"]:["ok","Sem sobra"]):dias<=0?["alert","Pedir hoje"]:dias<2?["warn","Pedir em breve"]:["ok","Estoque tranquilo"];
+  const sdA=L.saida&&L.saida.data;
+  const quando=sdA?"Aves carregadas em "+fmtData(L.saida.data):cA?"Ração cortada para o abate":!isFinite(dias)?"Sem consumo lançado ainda":dias<=0?"Estoque no ponto de pedido":dias<1?"Pedir ração hoje":dias<2?"Pedir ração amanhã":`Pedir ração em ${Math.floor(dias)} dias`;
   const shape="M20 44 L65 14 L110 44 L110 160 L65 192 L20 160 Z";
   const svg=`<svg class="silo-svg" viewBox="0 0 130 222" role="img" aria-label="Silo com ${nf(lvl*100)}% da capacidade">
     <defs><clipPath id="siloClip"><path d="${shape}"/></clipPath></defs>
@@ -996,13 +1107,13 @@ function drawSilo(){
     <div class="silo-top"><h3>${quando}</h3><span class="pill ${st[0]}">${st[1]}</span></div>
     ${svg}
     <div class="silo-figs">
-      ${fig(nf(EK)+" kg",`estimado agora (${hh}), de ${nf(SILO.cap)} kg`)}
-      ${cA?fig(new Date(cA.ts).toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}).replace(","," às"),"corte da ração; consumo encerrado")+fig(EA.kg>=50?nf(Math.round(EA.kg/10)*10)+" kg":"0 kg","sobra no silo no momento do corte"):`${isFinite(duracao)?fig(nf(duracao,1)+" dias",`de ração; acaba por volta de ${dataEm(Math.ceil(duracao))}`):fig("–","dias de ração; lance o primeiro dia para calcular")}
+      ${fig(nf(EK)+" kg",sdA?`no dia da saída, de ${nf(SILO.cap)} kg`:`estimado agora (${hh}), de ${nf(SILO.cap)} kg`)}
+      ${sdA?fig(fmtData(L.saida.data).slice(0,5),`saída das aves, com ${idadeSaida(L)} dias`)+(cA?fig(fmtDM(cA.ts),"corte da ração"):""):cA?fig(new Date(cA.ts).toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}).replace(","," às"),"corte da ração; consumo encerrado")+fig(EA.kg>=50?nf(Math.round(EA.kg/10)*10)+" kg":"0 kg","sobra no silo no momento do corte"):`${isFinite(duracao)?fig(nf(duracao,1)+" dias",`de ração; acaba por volta de ${dataEm(Math.ceil(duracao))}`):fig("–","dias de ração; lance o primeiro dia para calcular")}
       ${fig(dias<=0?"Hoje":!isFinite(dias)?"–":dataEm(Math.floor(dias)),`pedir até essa data, ao chegar em ${nf(SILO.pedido)} kg`)}
       ${fig(nf(pedir)+" kg","pedido sugerido para encher o silo")}`}
     </div>
     <div class="silo-cons">${c7.length?`<p>Consumo dos últimos 7 dias: média de ${nf(cm)} kg por dia, ${tend}</p>${bars}`:"<p>O consumo aparece aqui depois do primeiro lançamento do dia.</p>"}</div>
-    <p class="silo-foot">${(()=>{const f=idadeHoje(L)-S.idade;return f>0?`<b>Faltam lançar ${f} ${f===1?"dia":"dias"}.</b> O estoque desses dias é estimado; se chegou ração, lance as cargas para ele ficar certo. `:""})()}${leitTxt}${EA.kg<0?" Atenção: a conta ficou negativa; confira se alguma carga não foi lançada.":""}${cA?"":` O pedido sugerido deixa ${nf(SILO.margem)} kg de folga.`}</p>`;
+    <p class="silo-foot">${(()=>{const f=idadeHoje(L)-S.idade;return f>0?`<b>Faltam lançar ${f} ${f===1?"dia":"dias"}.</b> O estoque desses dias é estimado; se chegou ração, lance as cargas para ele ficar certo. `:""})()}${leitTxt}${EA.kg<0?" Atenção: a conta ficou negativa; confira se alguma carga não foi lançada.":""}${cA||sdA?"":` O pedido sugerido deixa ${nf(SILO.margem)} kg de folga.`}</p>`;
 }
 
 function zooDe(g){
@@ -1039,35 +1150,285 @@ function renderZoo(){
     ${tot?`<div class="kpis"><div class="kpi"><span>Aves na base</span><b>${nf(tot.viv)}</b><small>${ok.length} ${ok.length===1?"galpão":"galpões"}</small></div><div class="kpi"><span>Peso vivo total</span><b>${nf(Math.round(tot.sk))} kg</b><small>aves × peso de cada galpão</small></div></div>`:""}
     <p class="sub" style="font-size:.85rem">Cada galpão usa o peso informado pela integradora, quando houver; se não, a última pesagem, com a ração, as aves e a idade desse mesmo dia. A média da fazenda é ponderada pelo número de aves. Conversão = ração consumida ÷ kg de frango vivo; IEP = viabilidade × peso ÷ (idade × conversão) × 100.</p>`;
 }
-function renderPesoInteg(){
-  const box=$("piBox");if(!box)return;const pi=L.pesoInteg;if(piEdit!==false&&piEdit!==cur)piEdit=false;
-  if(piEdit!==false&&$("piForm"))return;
-  if(pi&&pi.kg>0&&piEdit===false){const z=zooDe(GALPOES[cur]);
-    box.innerHTML=`<div class="kpis"><div class="kpi"><span>Peso médio de saída</span><b>${nf(pi.kg,3)} kg</b><small>${pi.data?"abate em "+new Date(pi.data+"T00:00:00").toLocaleDateString("pt-BR")+", ":""}${z?z.idade+" dias":""}</small></div>
-      ${z&&z.ca?`<div class="kpi"><span>Conversão</span><b>${nf(z.ca,3)}</b><small>${nf(Math.round(z.rac))} kg de ração ÷ ${nf(Math.round(z.kg))} kg vivos</small></div><div class="kpi"><span>Viabilidade</span><b>${nf(z.viab,2)}%</b><small>${nf(z.viv)} aves${pi.aves?" carregadas":" vivas"}</small></div><div class="kpi"><span>GMD / IEP</span><b>${nf(z.gmd,1)} g · ${nf(z.iep)}</b><small>ganho médio diário e índice de eficiência</small></div>`:""}</div>
-      <p class="sub" style="font-size:.85rem;margin:0">Esse peso entra no resumo zootécnico da fazenda e já vem preenchido ao encerrar o lote.${MOSTRA_POR&&pi.por?` Lançado por ${esc(pi.por)}.`:""}</p>
-      <div class="cfg-actions no-print"><button class="btn ghost" type="button" id="piEditar">Editar peso</button><button class="sbtn danger" type="button" id="piDel">Remover</button></div>`}
-  else if(piEdit===false){box.innerHTML=`<p class="sub" style="margin:0">Quando a integradora mandar o peso médio do carregamento, lance aqui antes de encerrar o lote. O app calcula conversão, viabilidade, GMD e IEP com o peso real.</p><div class="cfg-actions no-print"><button class="btn" type="button" id="piEditar">Lançar peso da integradora</button></div>`}
-  else{const al=GALPOES[cur].L;box.innerHTML=`<form id="piForm" class="no-print"><div class="two"><label>Peso médio (kg)<input id="piKg" type="number" inputmode="decimal" step="0.001" min="0.3" max="6" required value="${pi&&pi.kg||""}"></label><label>Data do abate<input id="piData" type="date" value="${(pi&&pi.data)||al.abatePrev||isoD(new Date())}"></label></div>
-      <label>Aves carregadas (opcional)<small>Se deixar em branco, usa as aves vivas do lote</small><input id="piAves" type="number" inputmode="numeric" min="1" value="${pi&&pi.aves||""}"></label>
-      <div class="cfg-actions"><button class="btn" type="submit">Salvar peso</button><button class="btn ghost" type="button" id="piCancel">Cancelar</button></div></form>`;setTimeout(()=>$("piKg")&&$("piKg").focus(),0)}
+/* ===== Relatório geral da fazenda (lotes encerrados) ===== */
+const RECUP_DET={};
+function fazRodadas(){
+  const L0=[];(ARQ?ARQ.real:GALPOES).forEach((g,gi)=>{atualizaCamaHist(g);(g.hist||[]).forEach(r=>L0.push({...r,gi,galpao:g.L.galpao,det:detDe({...r,galpao:r.galpao||g.L.galpao})}))});
+  L0.sort((a,b)=>a.abate.localeCompare(b.abate));
+  const rod=[];L0.forEach(r=>{const t=new Date(r.abate+"T00:00:00").getTime(),u=rod[rod.length-1];
+    if(u&&t-u.fim<=20*864e5&&!u.lotes.some(x=>x.gi===r.gi)){u.lotes.push(r);u.fim=Math.max(u.fim,t)}else rod.push({ini:t,fim:t,lotes:[r]})});
+  return rod.reverse();
 }
-let piEdit=false;
+let fazSel=0;
+function renderFaz(){
+  const box=$("fazRel");if(!box)return;const rod=fazRodadas(),fd=t=>new Date(t).toLocaleDateString("pt-BR");
+  $("fazPer").innerHTML=rod.length?rod.map((r,i)=>`<option value="${i}">${fd(r.ini)}${r.fim>r.ini?" a "+fd(r.fim):""} (${r.lotes.length} ${r.lotes.length===1?"galpão":"galpões"})</option>`).join(""):"<option>Nenhum lote encerrado</option>";
+  if(fazSel>=rod.length)fazSel=0;$("fazPer").value=String(fazSel);
+  $("fazPdf").disabled=$("fazCsv").disabled=!rod.length;
+  if(!rod.length){box.innerHTML='<p class="sub">Quando os lotes forem encerrados, o relatório geral aparece aqui.</p>';window.__faz=null;return}
+  const R=rod[fazSel],ls=R.lotes.slice().sort((a,b)=>a.galpao.localeCompare(b.galpao,"pt",{numeric:true}));
+  const sm=(a,f)=>a.reduce((t,x)=>t+(+f(x)||0),0),dt=s2=>fmtData(s2);
+  const rec=r=>r.racaoRecebida!=null?r.racaoRecebida:(r.det?r.det.ini+r.det.dias.reduce((a,d)=>a+(+d.carga||0),0):null);
+  const tf=r=>r.racaoTransf!=null?r.racaoTransf:(r.det?(r.det.transf||[]).reduce((a,t)=>a+(+t.kg||0),0):null);
+  const aloj=sm(ls,r=>r.alojadas),aves=sm(ls,r=>r.aves),kg=sm(ls,r=>r.kg||r.aves*r.peso),rac=sm(ls,r=>r.racao);
+  const mort=sm(ls,r=>r.mortT),elim=sm(ls,r=>r.elimT),idade=sm(ls,r=>r.idade*r.aves)/aves,peso=kg/aves,viab=aves/aloj*100,ca=rac/kg;
+  const gmd=sm(ls,r=>(r.gmd||0)*r.aves)/aves,iepF=viab*peso/(idade*ca)*100;
+  const val=sm(ls,r=>r.valor),cama=sm(ls,r=>r.cama),gas=sm(ls,r=>r.gastos),luc=sm(ls,r=>r.lucro);
+  const recT=ls.every(r=>rec(r)!=null)?sm(ls,rec):null,sobT=sm(ls,r=>r.sobra),tfT=sm(ls,r=>tf(r)||0);
+  const cI=v=>v==null?"":v>=400?"pos":v<330?"neg":"";
+  /* tickets */
+  const linhas=[];ls.forEach(r=>{if(!r.det)return;const a0=new Date(r.alojamento+"T00:00:00");
+    if(r.det.ini>0)linhas.push({tk:"",obs:"carga do alojamento",data:a0,g:r.galpao,kg:r.det.ini});
+    r.det.dias.forEach((d,i)=>{if(+d.carga>0){const dd=new Date(a0);dd.setDate(dd.getDate()+i+1);linhas.push({tk:(d.ticket||"").split(",").map(t=>t.trim()).filter(Boolean).join(", "),fase:d.fase||"",data:dd,g:r.galpao,kg:+d.carga})}})});
+  const mapa=new Map(),grupos=[];
+  linhas.forEach(l=>{if(l.tk){if(!mapa.has(l.tk)){const gr={tk:l.tk,fase:l.fase,datas:[],partes:[],kg:0};mapa.set(l.tk,gr);grupos.push(gr)}const gr=mapa.get(l.tk);gr.datas.push(l.data);gr.partes.push({g:l.g,kg:l.kg});gr.kg+=l.kg}
+    else grupos.push({tk:"",fase:l.fase,obs:l.obs||"sem número",datas:[l.data],partes:[{g:l.g,kg:l.kg}],kg:l.kg})});
+  grupos.forEach(gr=>{gr.datas.sort((a,b)=>a-b);gr.data=gr.datas[0]});grupos.sort((a,b)=>a.data-b.data);
+  const semDet=ls.filter(r=>!r.det).map(r=>r.galpao);
+  const nTk=mapa.size+grupos.filter(x=>!x.tk&&x.obs!=="carga do alojamento").length;
+  const fas={};linhas.forEach(l=>{const k=l.fase||(l.obs==="carga do alojamento"?"Alojamento":"Sem fase");fas[k]=(fas[k]||0)+l.kg});
+  /* transferências, cortes, observações */
+  const trs=[];ls.forEach(r=>(r.det&&r.det.transf||[]).forEach(t=>{if(t.kg<0)trs.push({ts:t.ts,de:r.galpao,para:t.outro,kg:-t.kg})}));
+  ls.forEach(r=>(r.det&&r.det.transf||[]).forEach(t=>{if(t.kg>0&&!trs.some(x=>x.ts===t.ts&&x.de===t.outro&&x.para===r.galpao))trs.push({ts:t.ts,de:t.outro,para:r.galpao,kg:t.kg})}));
+  trs.sort((a,b)=>a.ts-b.ts);
+  const fdh=t=>new Date(t).toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}).replace(","," às");
+  const cts=[];ls.forEach(r=>(r.det&&r.det.cortes||[]).forEach(c=>cts.push({g:r.galpao,ts:c.ts,volta:c.volta})));cts.sort((a,b)=>a.ts-b.ts);
+  const obs=[];ls.forEach(r=>{if(!r.det)return;const a0=new Date(r.alojamento+"T00:00:00");r.det.dias.forEach((d,i)=>{if(d.obs&&String(d.obs).trim()){const dd=new Date(a0);dd.setDate(dd.getDate()+i+1);obs.push({g:r.galpao,dia:i+1,data:dd,t:String(d.obs).trim()})}})});
+  obs.sort((a,b)=>a.data-b.data);
+  const T=(h,b)=>`<div class="tbl"><table class="zoo"><thead><tr>${h.map(x=>`<th>${x}</th>`).join("")}</tr></thead><tbody>${b}</tbody></table></div>`;
+  const tot=c=>`<tr class="tot">${c.map(x=>`<td>${x}</td>`).join("")}</tr>`;
+  window.__faz={grupos,R};
+  box.innerHTML=`<div id="fazCab"><h3 style="margin:0">${esc(G.granja||"Fazenda")}: lotes abatidos ${fd(R.ini)}${R.fim>R.ini?" a "+fd(R.fim):""}</h3></div>
+  <div class="kpis"><div class="kpi"><span>Aves alojadas</span><b>${nf(aloj)}</b><small>${ls.length} ${ls.length===1?"galpão":"galpões"}</small></div><div class="kpi"><span>Aves carregadas</span><b>${nf(aves)}</b><small>viabilidade ${nf(viab,2)}%</small></div>
+   <div class="kpi"><span>Frango vivo</span><b>${nf(Math.round(kg))} kg</b><small>peso médio ${nf(peso,3)} kg</small></div><div class="kpi"><span>Conversão / IEP</span><b>${nf(ca,3)} · ${nf(iepF)}</b><small>idade média ${nf(idade,1)} dias</small></div></div>
+  <h3>Resultado zootécnico por galpão</h3>
+  ${T(["Galpão","Idade","Viab.","Peso","GMD","Conv.","IEP"],ls.map(r=>`<tr><td>${esc(r.galpao.replace(/^galp[aã]o\s+/i,""))}<small>abate ${dt(r.abate).slice(0,5)}</small></td><td>${r.idade}</td><td>${nf(r.viab,1)}%</td><td>${nf(r.peso,3)}</td><td>${r.gmd?nf(r.gmd,1):"–"}</td><td>${r.conv?nf(r.conv,3):"–"}</td><td class="${cI(r.iep)}">${r.iep?nf(r.iep):"–"}</td></tr>`).join("")+tot(["Fazenda",nf(idade,1),nf(viab,1)+"%",nf(peso,3),nf(gmd,1),nf(ca,3),nf(iepF)]))}
+  <h3>Aves</h3>
+  ${T(["Galpão","Alojadas","Mortas","Elimin.","Carregadas"],ls.map(r=>`<tr><td>${esc(r.galpao)}</td><td>${nf(r.alojadas)}</td><td>${r.mortT!=null?nf(r.mortT):"–"}<small>${r.mortT!=null?nf(r.mortT/r.alojadas*100,2)+"%":""}</small></td><td>${r.elimT!=null?nf(r.elimT):"–"}</td><td>${nf(r.aves)}</td></tr>`).join("")+tot(["Fazenda",nf(aloj),nf(mort)+`<small>${nf(mort/aloj*100,2)}%</small>`,nf(elim),nf(aves)]))}
+  <h3>Ração</h3>
+  ${T(["Galpão","Recebida","Transf.","Devolvida","Consumida"],ls.map(r=>{const a=rec(r),b=tf(r);return `<tr><td>${esc(r.galpao)}</td><td>${a!=null?nf(a):"–"}</td><td>${b?(b>0?"+":"−")+nf(Math.abs(b)):"–"}</td><td>${nf(r.sobra||0)}</td><td>${nf(Math.round(r.racao))}</td></tr>`}).join("")+tot(["Fazenda",recT!=null?nf(recT):"–",tfT?(tfT>0?"+":"−")+nf(Math.abs(tfT)):"0",nf(sobT),nf(Math.round(rac))]))}
+  <p class="sub" style="font-size:.85rem;margin-top:-8px">Em kg. Recebida = tickets + carga do alojamento. Devolvida = ração recolhida pela integradora. Consumida = recebida ± transferências − devolvida. As transferências se anulam entre os galpões. Ração líquida da fazenda: ${recT!=null?nf(recT-sobT):"–"} kg.</p>
+  <h3>Financeiro</h3>
+  ${T(["Galpão","Integração","Cama","Gastos","Lucro"],ls.map(r=>`<tr><td>${esc(r.galpao)}</td><td>${brl(r.valor||0)}</td><td>${brl(r.cama||0)}</td><td>${brl(r.gastos||0)}</td><td class="${r.lucro<0?"neg":"pos"}">${brl(r.lucro||0)}</td></tr>`).join("")+tot(["Fazenda",brl(val),brl(cama),brl(gas),brl(luc)]))}
+  <p class="sub" style="font-size:.85rem;margin-top:-8px">Lucro por ave alojada: ${brl(luc/aloj)}. Lucro por kg de frango: ${brl(luc/kg)}.</p>
+  <h3>Tickets de ração (${nTk})</h3>
+  ${ls.some(r=>r.det&&r.det.recup)?`<p class="sub" style="font-size:.85rem">Tickets e observações de ${ls.filter(r=>r.det&&r.det.recup).map(r=>esc(r.galpao)).join(", ")} recuperados da cópia dos dados de 14/10/2026; observações lançadas depois dessa data não aparecem.</p>`:""}
+  ${semDet.length?`<p class="sub" style="font-size:.85rem">Os tickets de ${semDet.join(", ")} não aparecem porque esses lotes foram encerrados antes desta versão do app, que ainda não guardava os detalhes no encerramento.</p>`:""}
+  ${grupos.length?`<div class="tbl"><table class="tkl"><thead><tr><th>Ticket</th><th>Kg</th><th>Data</th><th>Galpão</th></tr></thead><tbody>${grupos.map(gr=>`<tr><td>${gr.tk?esc(gr.tk):`– <small style="color:var(--muted)">(${gr.obs})</small>`}${gr.fase?`<br><small style="color:var(--muted)">${esc(gr.fase)}</small>`:""}</td><td>${nf(gr.kg)}</td><td>${[...new Set(gr.datas.map(x=>x.toLocaleDateString("pt-BR")))].join("<br>")}</td><td>${gr.partes.length>1?gr.partes.map(p=>`<span style="white-space:nowrap">${esc(p.g)}: ${nf(p.kg)}</span>`).join("<br>"):esc(gr.partes[0].g)}</td></tr>`).join("")}
+   <tr class="tot" style="font-weight:700"><td>Total recebido</td><td>${nf(sm(grupos,x=>x.kg))}</td><td></td><td></td></tr>${sobT?`<tr><td>Devolvida (recolhida)</td><td>−${nf(sobT)}</td><td></td><td>${ls.filter(r=>r.sobra).map(r=>`${esc(r.galpao)}: ${nf(r.sobra)}`).join("<br>")}</td></tr><tr class="tot" style="font-weight:700"><td>Líquida</td><td>${nf(sm(grupos,x=>x.kg)-sobT)}</td><td></td><td></td></tr>`:""}</tbody></table></div>
+   <p class="sub" style="font-size:.85rem">Por fase: ${Object.entries(fas).map(([k,v])=>`${esc(k)} ${nf(v)} kg`).join(" · ")}. Ticket dividido entre galpões aparece uma vez.</p>`:""}
+  ${trs.length?`<h3>Transferências de ração</h3>${T(["Data","De","Para","Kg"],trs.map(t=>`<tr><td>${fdh(t.ts)}</td><td>${esc(t.de)}</td><td>${esc(t.para)}</td><td>${nf(t.kg)}</td></tr>`).join(""))}`:""}
+  ${cts.length?`<h3>Corte da ração para o abate</h3>${T(["Galpão","Corte","Volta"],cts.map(c=>`<tr><td>${esc(c.g)}</td><td>${fdh(c.ts)}</td><td>${c.volta?fdh(c.volta):"–"}</td></tr>`).join(""))}`:""}
+  ${obs.length?`<h3>Observações dos lotes</h3>${obs.map(o=>`<div class="ajrow" style="grid-template-columns:1fr"><div><b>${esc(o.g)}, dia ${o.dia} (${o.data.toLocaleDateString("pt-BR")})</b><span>${esc(o.t)}</span></div></div>`).join("")}`:""}`;
+}
+$("fazPer").addEventListener("change",e=>{fazSel=+e.target.value||0;renderFaz()});
+$("fazPdf").addEventListener("click",()=>{const R=window.__faz&&window.__faz.R;if(!R)return;const n=(G.granja||"granja").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-");
+  const hh=new Date();gerarPDF($("fazSec"),`relatorio-lote-${n}-${isoD(new Date(R.fim))}-gerado-${String(hh.getHours()).padStart(2,"0")}h${String(hh.getMinutes()).padStart(2,"0")}.pdf`,`${G.granja||"Fazenda"}: relatório geral dos lotes`,["#fazCab"])});
+$("fazCsv").addEventListener("click",()=>{const f=window.__faz;if(!f)return;const q=v=>`"${String(v).replace(/"/g,'""')}"`;
+  const rows=[["Ticket","Fase","Data","Galpão","Kg"]];f.grupos.forEach(gr=>gr.partes.forEach((p,i)=>rows.push([gr.tk||gr.obs,gr.fase||"",gr.datas[Math.min(i,gr.datas.length-1)].toLocaleDateString("pt-BR"),p.g,String(p.kg).replace(".",",")])));
+  const b=new Blob(["\ufeff"+rows.map(r=>r.map(q).join(";")).join("\n")],{type:"text/csv"}),a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=`tickets-lotes-encerrados-${isoD(new Date(f.R.fim))}.csv`;a.click()});
+/* ===================== v2: fim do lote, fechamento e lotes anteriores ===================== */
+const sMin=S2=>({dias:S2.dias||[],estoqueInicial:+S2.estoqueInicial||0,ajustes:S2.ajustes||[],transf:S2.transf||[],cortes:S2.cortes||[],gastos:S2.gastos||[],pesos:{0:(S2.pesos||{})[0]||44},hidroInicial:S2.hidroInicial!=null?S2.hidroInicial:null});
+const fmtDM=t=>new Date(t).toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}).replace(","," às");
+let saidaEdit=false;
+function renderFimLote(){
+  const box=$("fimLote");if(!box)return;
+  if(ARQ){const x=ARQ.refs[cur];if(!x){box.innerHTML="";return}const h=x.h;
+    box.innerHTML=`<div class="card fim-card"><div class="card-h"><h2 class="card-t">Lote ${h.lote} encerrado</h2><span class="pill ok">Abate ${fmtData(h.abate)}</span></div>
+      <div class="kpis" style="margin:8px 0 6px">${[["Aves carregadas",nf(h.aves)],["Peso médio",nf(h.peso,3)+" kg"],["Conversão",h.conv?nf(h.conv,3):"–"],["IEP",h.iep?nf(h.iep):"–"]].map(([a,b])=>`<div class="kpi"><span>${a}</span><b>${b}</b></div>`).join("")}</div>
+      ${S.idade<idadeSaida(L)?`<p class="sub" style="margin:4px 0 0">Faltam lançar os dias ${S.idade+1} a ${idadeSaida(L)} deste lote. Se quiser, lance em <b>Lançar dia</b>.</p>`:""}
+      <div class="cfg-actions"><button class="btn ghost" type="button" data-fim="fech">Ver ou corrigir o fechamento</button></div></div>`;return}
+  const ih=idadeHoje(L),cA=corteAtivo(S),sa=L.saida&&L.saida.data?L.saida:null,fi=L.fechInteg;
+  if(ih<35&&!cA&&!sa&&!fi&&!(cortesDe(S).length)){box.innerHTML="";return}
+  const passo=(ok,t,sub,btn)=>`<div class="ajrow"><div><b>${ok?'<i class="ok-txt" style="font-style:normal">✓</i> ':""}${t}</b><span>${sub}</span></div>${btn||""}</div>`;
+  const ct=cortesDe(S).slice().sort((a,b)=>b.ts-a.ts)[0];
+  let h=`<div class="card fim-card"><div class="card-h"><h2 class="card-t">Fim do lote</h2>${sa?'<span class="pill warn">Aguardando fechamento</span>':""}</div>`;
+  h+=passo(!!ct,"Corte da ração",ct?`Cortada em ${fmtDM(ct.ts)}${ct.volta?`, voltou em ${fmtDM(ct.volta)}`:""}.`:"Registre quando a ração for cortada para o abate.",ct?"":`<button class="sbtn" type="button" data-fim="corte">Registrar</button>`);
+  if(saidaEdit&&!bloqueado){h+=`<form id="saidaForm" style="margin:10px 0"><p class="sub" style="margin:0">A partir da saída, a idade, o peso estimado e o consumo param de contar.</p>
+      <div class="two"><label>Data da saída<input id="saData" type="date" required value="${sa?sa.data:isoD(new Date())}" max="${isoD(new Date())}"></label><label>Aves carregadas<small>Opcional</small><input id="saAves" type="number" inputmode="numeric" min="1" value="${sa&&sa.aves?sa.aves:""}"></label></div>
+      <div class="cfg-actions"><button class="btn" type="submit">Salvar saída</button><button class="btn ghost" type="button" data-fim="cancel">Cancelar</button></div></form>`}
+  else h+=passo(!!sa,"Saída das aves",sa?`Carregadas em ${fmtData(sa.data)}, com ${idadeSaida(L)} dias${sa.aves?`, ${nf(sa.aves)} aves`:""}. O lote parou de contar nesse dia.`:"Quando o caminhão levar as aves, registre aqui: o lote para de contar dias.",
+    sa?`<button class="sbtn" type="button" data-fim="saida">Alterar</button>`:`<button class="sbtn" type="button" data-fim="saida">Registrar</button>`);
+  h+=passo(!!fi,"Fechamento da integradora",fi?`Lançado: peso ${nf(fi.peso,3)} kg${fi.aves?`, ${nf(fi.aves)} aves`:""}. Veja a comparação no Relatório.`:"Quando chegar o fechamento, lance os números para o app comparar com os seus.",`<button class="sbtn" type="button" data-fim="fech">${fi?"Ver":"Lançar"}</button>`);
+  h+=passo(false,"Encerrar o lote","Guarda tudo em Lotes anteriores e começa um lote novo, limpo.",`<button class="sbtn" type="button" data-fim="enc">Encerrar</button>`);
+  box.innerHTML=h+"</div>";
+}
+$("fimLote").addEventListener("click",e=>{
+  const b=e.target.closest("[data-fim]");if(!b)return;const a=b.dataset.fim;
+  if(a==="fech"){showTab("relatorio");relTab("galpao");setTimeout(()=>$("fechTit").scrollIntoView({behavior:"smooth",block:"start"}),60);return}
+  if(bloqueado){toast(msgBloq());return}
+  if(a==="corte"){abreRc("corte");$("ajusteBox").scrollIntoView({behavior:"smooth",block:"start"})}
+  else if(a==="saida"){saidaEdit=true;renderFimLote()}
+  else if(a==="cancel"){saidaEdit=false;renderFimLote()}
+  else if(a==="enc"){fillCfg(cur);showTab("config");$("encOpen").click();setTimeout(()=>$("encTitle").scrollIntoView({behavior:"smooth",block:"start"}),60)}
+});
+$("fimLote").addEventListener("submit",e=>{
+  if(e.target.id!=="saidaForm")return;e.preventDefault();if(bloqueado){toast(msgBloq());return}
+  const dt=$("saData").value,av=+$("saAves").value||null;if(!dt)return;
+  const id=Math.round((parseD(dt)-L.alojamento)/864e5);
+  if(id<S.idade){toast(`Já há dias lançados até o dia ${S.idade}. A saída precisa ser no dia ${S.idade} ou depois.`);return}
+  if(id<1){toast("A data precisa ser depois do alojamento.");return}
+  if(av&&av>L.alojadas){toast("As aves carregadas não podem passar das alojadas.");return}
+  L.saida={data:dt,aves:av,por:quem()};saidaEdit=false;renderAll();toast(`Saída registrada: o lote parou nos ${id} dias.`);
+});
+
+/* ----- fechamento da integradora ----- */
+const FECH_CAMPOS=[["data","Data do abate","date"],["aves","Aves carregadas","int"],["peso","Peso médio (kg)","dec3"],["mort","Mortalidade total (mortas + eliminadas)","int"],["enviada","Ração enviada (kg)","int"],["sobra","Sobra recolhida (kg)","int"],["consumida","Ração consumida (kg)","int"],["conv","Conversão","dec3"],["valor","Valor líquido (R$)","dec2"]];
+function fechComparacao(g,f){
+  const S2=g.S,L2=g.L,sm=a=>(a||[]).reduce((t,x)=>t+(+x||0),0),perd=sm(S2.mort)+sm(S2.elim),viv=L2.alojadas-perd;
+  const rec=(+S2.estoqueInicial||0)+(S2.dias||[]).reduce((a,d)=>a+(+d.carga||0),0),tf=transfLiq(S2);
+  const silo=Math.max(0,estoqueAgoraDe(g).kg),sob=f.sobra!=null?+f.sobra:silo,cons=Math.max(0,rec+tf-sob);
+  const aves=f.aves||viv,conv=f.peso>0&&aves>0?cons/(aves*f.peso):null;
+  const R=[],faltam=Math.max(0,(idadeSaida(L2)||S2.idade)-S2.idade);
+  const add=(nome,iv,av,fmt,lim,dica)=>{if(iv==null||iv===""||av==null)return;const d=+iv-av;R.push({nome,iv:fmt(+iv),av:fmt(av),d,ds:(d>0?"+":d<0?"−":"")+fmt(Math.abs(d)),dif:Math.abs(d)>lim,dica})};
+  const n0=v=>nf(Math.round(v)),n3=v=>nf(v,3);
+  add("Aves carregadas",f.aves,viv,n0,Math.max(30,L2.alojadas*0.001),`No app ficam ${n0(viv)} aves vivas (alojadas − mortas − eliminadas lançadas).${faltam?` Faltam lançar ${faltam} ${faltam===1?"dia":"dias"} de mortalidade.`:""} Diferença costuma ser mortalidade não lançada, erro na contagem do alojamento ou do carregamento.`);
+  add("Mortalidade total",f.mort,perd,n0,30,`O app soma ${n0(sm(S2.mort))} mortas e ${n0(sm(S2.elim))} eliminadas.${faltam?` Faltam ${faltam} ${faltam===1?"dia":"dias"} para lançar.`:""} Confira dias sem lançamento ou digitados errado em Lançar dia.`);
+  add("Ração enviada",f.enviada,rec,n0,100,`A soma dos tickets no app é ${n0(rec)} kg. ${f.enviada>rec?"A integradora mandou mais: pode faltar ticket lançado ou carga digitada com menos kg.":"O app tem mais: confira ticket repetido ou digitado com kg a mais."}`);
+  add("Sobra recolhida",f.sobra,silo,n0,300,`O app estimou ${n0(silo)} kg no silo. Diferença grande indica estoque sem ajuste recente ou consumo diferente do estimado.`);
+  add("Ração consumida",f.consumida,cons,n0,Math.max(300,cons*0.003),`No app: tickets ${n0(rec)}${tf?` ${tf>0?"+":"−"} transferências ${n0(Math.abs(tf))}`:""} − sobra ${n0(sob)} = ${n0(cons)} kg.`);
+  add("Conversão",f.conv,conv,n3,0.01,"Segue as diferenças de ração, aves e peso acima.");
+  if(f.aves)R.push({nome:"Viabilidade",iv:nf(f.aves/L2.alojadas*100,2)+"%",av:nf(viv/L2.alojadas*100,2)+"%",ds:"",dif:false});
+  return {R,cons,conv,rec,tf,silo,viv};
+}
+let fechEdit=false;
+function renderPesoInteg(){
+  const box=$("piBox");if(!box)return;
+  const g=GALPOES[cur],f=L.fechInteg||(L.pesoInteg&&L.pesoInteg.kg?{peso:L.pesoInteg.kg,data:L.pesoInteg.data,aves:L.pesoInteg.aves}:null);
+  if(fechEdit!==false&&fechEdit!==cur)fechEdit=false;
+  if(fechEdit!==false&&$("fechForm"))return;
+  if(fechEdit===false&&!f){box.innerHTML=`<p class="sub" style="margin:0">Quando a integradora mandar o fechamento do lote (foto ou PDF), lance aqui os números. O app compara com os seus e aponta onde estão as diferenças.</p><div class="cfg-actions no-print"><button class="btn" type="button" id="fechAbrir">Lançar fechamento</button></div>`;return}
+  if(fechEdit!==false){const v=k=>f&&f[k]!=null?f[k]:"";const sa=L.saida&&L.saida.data?L.saida:{};
+    box.innerHTML=`<form id="fechForm" class="no-print" style="display:grid;gap:10px;border:0;padding:0;background:none"><p class="sub" style="margin:0">Só o peso é obrigatório. Preencha o que vier no fechamento: quanto mais campos, mais completa a comparação.</p>
+      <div class="two">${FECH_CAMPOS.map(([k,t,tp])=>`<label>${t}<input id="fc_${k}" ${tp==="date"?'type="date"':`type="text" inputmode="decimal"`} value="${tp==="date"?(v(k)||sa.data||L.abatePrev||""):(v(k)===""?(k==="aves"&&sa.aves?sa.aves:""):String(v(k)).replace(".",","))}"${k==="peso"?" required":""}></label>`).join("")}</div>
+      <div class="cfg-actions"><button class="btn" type="submit">Salvar fechamento</button><button class="btn ghost" type="button" id="fechCancel">Cancelar</button></div></form>`;return}
+  const C=fechComparacao(g,f),nd=C.R.filter(x=>x.dif).length;
+  box.innerHTML=`<div class="kpis" style="margin:0">${[["Peso de saída",nf(f.peso,3)+" kg",f.data?"abate "+fmtData(f.data):""],["Conversão pelo app",C.conv?nf(C.conv,3):"–",`${nf(Math.round(C.cons))} kg ÷ ${nf(Math.round((f.aves||C.viv)*f.peso))} kg vivos`],["Diferenças",nd?`${nd} ${nd===1?"ponto":"pontos"}`:"Nenhuma",nd?"veja abaixo o que conferir":"os números batem"]].map(([a,b,c])=>`<div class="kpi"><span>${a}</span><b class="${a==="Diferenças"?(nd?"al-txt":"ok-txt"):""}">${b}</b><small>${c}</small></div>`).join("")}</div>
+    ${C.R.length?`<div class="tbl" style="margin:10px 0 4px"><table class="cmp"><thead><tr><th>Item</th><th>Integradora</th><th>App</th><th>Dif.</th></tr></thead><tbody>${C.R.map(x=>`<tr class="${x.dif?"dif":""}"><td><b>${x.nome}</b>${x.dif&&x.dica?`<span class="dica">${x.dica}</span>`:""}</td><td>${x.iv}</td><td>${x.av}</td><td class="${x.dif?"neg":""}">${x.ds||"–"}</td></tr>`).join("")}</tbody></table></div>`:""}
+    ${f.valor!=null&&f.valor!==""?`<p class="sub" style="margin:4px 0">Valor líquido informado: <b>${brl(+f.valor)}</b>.</p>`:""}
+    <p class="sub" style="font-size:.82rem;margin:4px 0 0">Em vermelho, o que passou da tolerância. ${ARQ?"Ao salvar, o resultado do lote encerrado é atualizado com esses números.":"Ao encerrar o lote, esses números já vêm preenchidos."}</p>
+    <div class="cfg-actions no-print" style="margin-top:8px"><button class="btn ghost" type="button" id="fechAbrir">Editar fechamento</button><button class="sbtn danger" type="button" id="fechDel">Remover</button></div>`;
+}
 $("piBox").addEventListener("click",e=>{
   const id=e.target.id;
-  if(id==="piEditar"){if(bloqueado){toast(msgBloq());return}piEdit=cur;renderPesoInteg()}
-  else if(id==="piCancel"){piEdit=false;$("piBox").innerHTML="";renderPesoInteg()}
-  else if(id==="piDel"){if(bloqueado){toast(msgBloq());return}const b=e.target;if(!b.classList.contains("confirm")){b.classList.add("confirm");b.textContent="Confirmar";setTimeout(()=>{if(b.isConnected){b.classList.remove("confirm");b.textContent="Remover"}},4000);return}
-    delete L.pesoInteg;renderAll();toast("Peso da integradora removido.")}
+  if(id==="fechAbrir"){if(bloqueado){toast(msgBloq());return}fechEdit=cur;renderPesoInteg()}
+  else if(id==="fechCancel"){fechEdit=false;$("piBox").innerHTML="";renderPesoInteg()}
+  else if(id==="fechDel"){if(bloqueado){toast(msgBloq());return}const b=e.target;if(!b.classList.contains("confirm")){b.classList.add("confirm");b.textContent="Confirmar";setTimeout(()=>{if(b.isConnected){b.classList.remove("confirm");b.textContent="Remover"}},4000);return}
+    delete L.fechInteg;delete L.pesoInteg;renderAll();toast("Fechamento removido.")}
 });
 $("piBox").addEventListener("submit",e=>{
   e.preventDefault();if(bloqueado){toast(msgBloq());return}
-  let kg=+String($("piKg").value).replace(",",".");if(kg>50)kg=kg/1000;
-  if(!(kg>=0.3&&kg<=6)){toast("Informe o peso médio em kg, por exemplo 3,150.");return}
-  const aves=+$("piAves").value||null;if(aves&&aves>L.alojadas){toast("As aves carregadas não podem passar das alojadas.");return}
-  L.pesoInteg={kg,data:$("piData").value||null,aves,por:quem()};piEdit=false;renderAll();toast(`Peso da integradora salvo: ${nf(kg,3)} kg.`);
+  const f={};for(const [k,,tp] of FECH_CAMPOS){const raw=$("fc_"+k).value;if(tp==="date"){f[k]=raw||null;continue}const v=parseDec(raw);f[k]=v==null?null:v}
+  if(f.peso>50)f.peso/=1000;if(f.conv>10)f.conv/=1000;
+  if(!(f.peso>=0.3&&f.peso<=6)){toast("Informe o peso médio em kg, por exemplo 3,150.");return}
+  if(f.aves&&f.aves>L.alojadas){toast("As aves carregadas não podem passar das alojadas.");return}
+  f.por=quem();L.fechInteg=f;L.pesoInteg={kg:f.peso,data:f.data,aves:f.aves};fechEdit=false;
+  if(ARQ){const h=ARQ.refs[cur].h;if(f.aves)h.aves=f.aves;h.peso=f.peso;if(f.sobra!=null)h.sobra=f.sobra;if(f.valor!=null)h.valor=f.valor;if(f.data){h.abate=f.data;L.saida={data:f.data,aves:h.aves}}h.editado={ts:Date.now(),por:quem()}}
+  renderAll();toast("Fechamento salvo. Confira as diferenças apontadas.");
 });
-function renderRelatorio(){renderPesoInteg();renderZoo();
+
+/* ----- Relatório: sub-abas ----- */
+let relAtual="galpao";
+function relTab(t){relAtual=t;document.querySelectorAll("#relNav button").forEach(b=>b.setAttribute("aria-selected",b.dataset.rel===t));$("relGalpao").hidden=t!=="galpao";$("relFazenda").hidden=t!=="fazenda";}
+document.querySelectorAll("#relNav button").forEach(b=>b.addEventListener("click",()=>{relTab(b.dataset.rel);window.scrollTo({top:0})}));
+
+/* ----- Lotes anteriores: abre o app inteiro no lote ----- */
+function renderLotesLista(){
+  const box=$("lotesLista");if(!box)return;const rod=fazRodadas();
+  if(!rod.length){box.innerHTML='<p class="sub">Quando um lote for encerrado, ele aparece aqui.</p>';return}
+  const fd=t=>new Date(t).toLocaleDateString("pt-BR");
+  box.innerHTML=rod.map((R,ri)=>{const al=R.lotes.map(r=>parseD(r.alojamento).getTime()),ini=Math.min(...al);
+    const aves=R.lotes.reduce((a,r)=>a+(r.aves||0),0),kg=R.lotes.reduce((a,r)=>a+(r.kg||r.aves*r.peso||0),0),rac=R.lotes.reduce((a,r)=>a+(r.racao||0),0);
+    const ab=ARQ?ARQ.R&&ARQ.R.ini===R.ini:false;
+    const num=rod.length-ri,iep=R.lotes.reduce((a,r)=>a+(r.iep||0)*(r.aves||0),0)/Math.max(1,aves),luc=R.lotes.reduce((a,r)=>a+(r.lucro||0),0);
+    return `<details class="lote-card"${loteAberto===R.ini?" open":""} data-ini="${R.ini}"><summary><h3>Lote ${num} · ${fd(ini).slice(0,5)} a ${fd(R.fim)}</h3><p>${R.lotes.length} ${R.lotes.length===1?"galpão":"galpões"} · ${nf(aves)} aves · conversão ${kg?nf(rac/kg,3):"–"}</p></summary>
+      <div class="lote-in"><div class="kpis" style="margin:0">${[["Aves carregadas",nf(aves)],["Peso médio",kg&&aves?nf(kg/aves,3)+" kg":"–"],["Conversão",kg?nf(rac/kg,3):"–"],["IEP médio",iep?nf(iep):"–"]].map(([a,b])=>`<div class="kpi"><span>${a}</span><b>${b}</b></div>`).join("")}</div>
+      <p class="sub" style="margin:0">Escolha o galpão para abrir o app inteiro naquele lote:</p>
+      <div class="lote-gs">${R.lotes.slice().sort((a,b)=>a.galpao.localeCompare(b.galpao,"pt",{numeric:true})).map(r=>`<button type="button" data-ri="${ri}" data-gi="${r.gi}">${esc(r.galpao)}<small>abate ${fmtData(r.abate).slice(0,5)} · CA ${r.conv?nf(r.conv,3):"–"}</small></button>`).join("")}</div>
+      <div class="cfg-actions"><button class="btn ghost" type="button" data-fazpdf="${ri}">Relatório geral do lote (PDF)</button><button class="btn ghost" type="button" data-fazcsv="${ri}">Planilha dos tickets</button></div></div></details>`}).join("");
+}
+let loteAberto=null;
+$("lotesLista").addEventListener("toggle",e=>{const d=e.target;if(d.classList&&d.classList.contains("lote-card")){if(d.open)loteAberto=+d.dataset.ini;else if(loteAberto===+d.dataset.ini)loteAberto=null}},true);
+$("lotesLista").addEventListener("click",e=>{
+  const b=e.target.closest("[data-ri]");if(b){entrarArquivo(+b.dataset.ri,+b.dataset.gi);return}
+  const p=e.target.closest("[data-fazpdf],[data-fazcsv]");if(!p)return;
+  fazSel=+(p.dataset.fazpdf??p.dataset.fazcsv);renderFaz();
+  if(p.dataset.fazcsv!=null){$("fazCsv").click();return}
+  $("fazSec").hidden=false;try{$("fazPdf").click()}finally{$("fazSec").hidden=true}
+});
+function galpaoDoLote(h,gReal){
+  if(!h.arq){
+    const d=detDe({...h,galpao:h.galpao||gReal.L.galpao})||{ini:0,dias:[]};
+    const dias=JSON.parse(JSON.stringify(d.dias||[]));
+    dias.forEach(x=>{if(x.mort==null)x.mort=0;if(x.elim==null)x.elim=0;if(x.carga==null)x.carga=0});
+    if(d.aloj&&h.alojadas<d.aloj&&dias.length){const dif=d.aloj-h.alojadas;let k=0;dias.forEach((x,i)=>{if(x.mort>dias[k].mort)k=i});if(dias[k].mort>=dif)dias[k].mort-=dif}
+    (h.pesagens||[]).forEach(p=>{if(dias[p.d-1]&&!(dias[p.d-1].peso>0))dias[p.d-1].peso=p.peso});
+    h.arq={L:{galpao:h.galpao||gReal.L.galpao,linhagem:h.linhagem,alojadas:h.alojadas,alojamento:h.alojamento,relAgua:gReal.L.relAgua||1.8,fases:gReal.L.fases},
+      S:{dias,estoqueInicial:+d.ini||0,ajustes:(d.ajustes||[]).slice(),transf:(d.transf||[]).slice(),cortes:(d.cortes||[]).slice(),gastos:(d.gastos||[]).slice(),pesos:{0:h.peso0||44},hidroInicial:null},SILO:{...gReal.SILO}};
+    if(d.recup)h.arq.recup=true;delete h.det;
+  }
+  const A=h.arq,S2=JSON.parse(JSON.stringify(A.S));Object.assign(S2,{idade:S2.dias.length,racaoAt:{},racaoTotal:0,mort:[],consumos:[],estoque:0});
+  const Lv={...A.L,alojamento:parseD(A.L.alojamento),saida:{data:h.abate,aves:h.aves}};if(h.fechInteg)Lv.fechInteg=h.fechInteg;delete Lv.pesoInteg;
+  if(!Array.isArray(gReal.camas))gReal.camas=[];
+  return {L:Lv,S:S2,SILO:{...(A.SILO||gReal.SILO)},hist:[],camas:gReal.camas,arqRef:{lote:h.lote}};
+}
+function resumoDoLote(h,v){
+  const S2=v.S,L2=v.L,sm=a=>(a||[]).reduce((t,x)=>t+(+x||0),0);
+  h.galpao=L2.galpao;h.linhagem=L2.linhagem;h.alojadas=L2.alojadas;h.alojamento=isoD(L2.alojamento);
+  h.idade=Math.max(1,Math.round((parseD(h.abate)-L2.alojamento)/864e5));
+  if(S2.dias.length>=h.idade-1||h.mortT==null){h.mortT=sm(S2.mort);h.elimT=sm(S2.elim)}
+  const rec=(+S2.estoqueInicial||0)+S2.dias.reduce((a,d)=>a+(+d.carga||0),0),tf=(S2.transf||[]).length?transfLiq(S2):(+h.racaoTransf||0);
+  h.racaoRecebida=rec;h.racaoTransf=tf;h.racao=Math.max(0,rec+tf-(+h.sobra||0));
+  h.kg=h.aves*h.peso;h.conv=h.racao>0&&h.kg>0?h.racao/h.kg:null;h.viab=h.aves/h.alojadas*100;h.iep=h.conv?h.viab*h.peso/(h.idade*h.conv)*100:null;
+  h.peso0=(S2.pesos||{})[0]||h.peso0;h.gmd=(h.peso*1000-(h.peso0||44))/h.idade;
+  h.gastos=(S2.gastos||[]).reduce((a,x)=>a+(+x.val||0),0);const gc={};(S2.gastos||[]).forEach(x=>gc[x.cat]=(gc[x.cat]||0)+x.val);h.gastosCat=gc;
+  h.lucro=(h.valor||0)+(h.cama||0)-h.gastos;
+  const pad=PADROES[L2.linhagem]||PADROES["Ross 308"];
+  h.pesagens=Object.keys(S2.pesos||{}).map(Number).filter(d=>d>0).sort((a,b)=>a-b).map(d=>{const perd=sm((S2.mort||[]).slice(0,d))+sm((S2.elim||[]).slice(0,d)),viv=L2.alojadas-perd,p=S2.pesos[d],r=(S2.racaoAt||{})[d];
+    return {d,peso:p,padrao:Math.round(padTab(pad,d)),conv:r&&viv>0?r/(viv*p/1000):null,viab:viv/L2.alojadas*100}});
+  let aguaT=0,racaoAg=0;(S2.agua||[]).forEach((x,i)=>{if(x!=null){aguaT+=x;racaoAg+=(S2.consumos||[])[i]||0}});h.aguaT=aguaT||null;h.relAgua=racaoAg?aguaT/racaoAg:null;
+}
+function sincronizaArquivo(){
+  if(!ARQ)return;
+  GALPOES.forEach((v,k)=>{const x=ARQ.refs[k];if(!x)return;const h=x.h;
+    const Ls={...v.L,alojamento:isoD(v.L.alojamento)};delete Ls.saida;delete Ls.fechInteg;delete Ls.pesoInteg;delete Ls.encerrado;
+    h.arq={...h.arq,L:Ls,S:JSON.parse(JSON.stringify(sMin(v.S))),SILO:{...v.SILO}};
+    if(v.L.fechInteg)h.fechInteg=v.L.fechInteg;else delete h.fechInteg;
+    resumoDoLote(h,v)});
+}
+function entrarArquivo(ri,gi){
+  if(ARQ)sairArquivo(true);
+  const R=fazRodadas()[ri];if(!R)return;
+  const refs=R.lotes.map(r=>{const g=GALPOES[r.gi];return {gi:r.gi,lote:r.lote,h:(g.hist||[]).find(x=>x.lote===r.lote),gReal:g}}).filter(x=>x.h)
+    .sort((a,b)=>a.gReal.L.galpao.localeCompare(b.gReal.L.galpao,"pt",{numeric:true}));
+  if(!refs.length)return;
+  const virt=refs.map(x=>galpaoDoLote(x.h,x.gReal));
+  ARQ={real:GALPOES.slice(),curReal:cur,refs,R};
+  GALPOES.splice(0,GALPOES.length,...virt);
+  GALPOES.forEach(g=>recalcula(g.S));
+  editDia=null;fechEdit=false;saidaEdit=false;
+  document.body.classList.add("arq");
+  useGalpao(Math.max(0,refs.findIndex(x=>x.gi===gi)));renderAll();showTab("hoje");
+  toast(`Abrindo o lote ${refs[0].lote} do ${L.galpao}. Para voltar, toque em Voltar ao lote atual.`);
+}
+function sairArquivo(silencioso){
+  if(!ARQ)return;sincronizaArquivo();const c=ARQ.curReal;
+  GALPOES.splice(0,GALPOES.length,...ARQ.real);ARQ=null;document.body.classList.remove("arq");
+  editDia=null;fechEdit=false;useGalpao(Math.min(c,GALPOES.length-1));
+  if(silencioso)return;renderAll();showTab("relatorio");relTab("galpao");setTimeout(()=>$("relLotes").scrollIntoView({block:"start"}),50);
+}
+function renderArqBar(){
+  const b=$("arqBar");if(!b)return;b.hidden=!ARQ;if(!ARQ)return;
+  const x=ARQ.refs[cur],h=x&&x.h;
+  $("arqTit").textContent=h?`Lote ${h.lote} · ${L.galpao}`:"Lote anterior";
+  $("arqSub").textContent=h?`De ${fmtData(h.alojamento)} a ${fmtData(h.abate)}. Alterações aqui ficam no lote encerrado.`:"";
+}
+$("arqSair").addEventListener("click",()=>sairArquivo());
+/* menu de ações do silo fecha ao escolher */
+document.querySelector("#siloMenu .menu-list").addEventListener("click",()=>{$("siloMenu").open=false;setTimeout(()=>{const f=["ctForm","rcForm","tfForm"].map($).find(x=>x&&!x.hidden);if(f)f.scrollIntoView({behavior:"smooth",block:"center"})},50)});
+document.addEventListener("click",e=>{const m=$("siloMenu");if(m&&m.open&&!m.contains(e.target))m.open=false});
+
+function renderRelatorio(){renderPesoInteg();renderLotesLista();renderZoo();renderFaz();
   const d=ultimaPesagem(),pr=projection();
   $("repSub").textContent=`${G.granja}, ${L.galpao}. Emitido em ${dateAt(S.idade)}, ${S.idade} dias de lote.`;
   $("repMeta").innerHTML=[["Linhagem",L.linhagem],["Alojamento",dateAt(0)],["Aves alojadas",nf(L.alojadas)],["Aves vivas",nf(vivas(S.idade))],["Mortalidade acumulada",nf(mortAte(S.idade))],["Aves eliminadas",nf(elimAte(S.idade))],["Ração consumida",nf(S.racaoTotal)+" kg"]].map(([a,b])=>`<div><span>${a}</span><b>${b}</b></div>`).join("");
@@ -1114,9 +1475,11 @@ function renderLancar(){
   if(ed){
     const d=S.dias[editDia];
     $("lancarTitle").textContent=`Editando o dia ${editDia+1} (${dateAt(editDia+1)})`;
-    $("editTxt").textContent="Corrija o que precisar e salve.";
+    $("editTxt").textContent="Corrija o que precisar e salve.";$("form").hidden=false;$("lancarFim").hidden=true;
   }else{
     $("lancarTitle").textContent=`Lançamento do dia ${S.idade+1} (${dateAt(S.idade+1)})`;
+    {const sd=idadeSaida(L),fimL=sd!=null&&S.idade>=sd;$("form").hidden=fimL;$("lancarFim").hidden=!fimL;
+     if(fimL){$("lancarTitle").textContent="Todos os dias do lote estão lançados";$("lancarFim").textContent=`As aves saíram em ${fmtData(L.saida.data)}, com ${sd} dias. Para corrigir um dia, toque em Editar na lista abaixo.`}}
         const hu=S.hidroUlt!=null?S.hidroUlt:S.hidroInicial;$("fAgua").placeholder=hu!=null?`última leitura: ${fmtM3(hu)}`:"ex.: 5006,44";
   }
   const n=S.dias.length,idx=[...Array(n).keys()].reverse(),mostrar=verTodosDias?idx:idx.slice(0,7);
@@ -1152,7 +1515,66 @@ function renderHist(){
   $("histTec").innerHTML=`<div class="tbl"><table><thead><tr><th>Lote</th><th>Abate</th><th>Idade</th><th>Peso</th><th>Conversão</th><th>Viabilidade</th><th>IEP</th><th></th></tr></thead><tbody>${rs.map(r=>`<tr><td>${r.lote}</td><td>${fmtData(r.abate)}</td><td>${r.idade} d</td><td>${nf(r.peso,3)} kg</td><td>${r.conv?nf(r.conv,2):"–"}</td><td>${nf(r.viab,2)}%</td><td>${r.iep?nf(r.iep):"–"}</td><td><button type="button" class="vbtn" data-lote="${r.lote}">Ver tudo</button></td></tr>`).join("")}</tbody></table></div>`;
   $("histFin").innerHTML=`<div class="tbl"><table><thead><tr><th>Lote</th><th>Integração</th><th>Cama</th><th>Gastos</th><th>Lucro</th><th>Lucro por ave</th><th>Custo por ave</th><th></th></tr></thead><tbody>${rs.map(r=>`<tr><td>${r.lote} (${fmtData(r.abate)})</td><td>${brl(r.valor)}</td><td>${brl(r.cama||0)}</td><td>${brl(r.gastos)}</td><td class="${r.lucro<0?"neg":"pos"}">${brl(r.lucro)}</td><td class="${r.lucro<0?"neg":""}">${brl(r.lucro/r.alojadas)}</td><td>${brl(r.gastos/r.alojadas)}</td><td><button type="button" class="vbtn" data-lote="${r.lote}">Ver tudo</button></td></tr>`).join("")}</tbody></table></div><p class="sub" style="font-size:.85rem">Lucro = valor recebido da integração mais a venda de cama de frango do lote, menos os gastos lançados no lote. Valores por ave consideram as aves alojadas.</p>`;
 }
-let loteVolta="relatorio";
+let loteVolta="relatorio",loteNum=null,ltEdit=null;
+const detDe=r=>{if(r.arq&&r.arq.S){const a=r.arq.S;return {ini:+a.estoqueInicial||0,dias:a.dias||[],transf:a.transf||[],cortes:a.cortes||[],ajustes:a.ajustes||[],gastos:a.gastos||[],recup:!!r.arq.recup}}return r.det||RECUP_DET[r.galpao+"|"+r.alojamento]||null};
+function tkLoteHtml(r){
+  const d=detDe(r);if(!d)return '<p class="sub">Os tickets deste lote não foram guardados (lote encerrado antes da versão que guarda os detalhes).</p>';
+  const a0=new Date(r.alojamento+"T00:00:00"),dt=i=>{const x=new Date(a0);x.setDate(x.getDate()+i+1);return x};
+  const fases=fasesDe(GALPOES[cur].L).map(f=>f.nome);
+  const ls=[];d.dias.forEach((x,i)=>{if(+x.carga>0)ls.push(i)});
+  const linha=i=>{const x=d.dias[i];if(ltEdit===i)return `<tr><td colspan="4"><form id="ltForm" data-i="${i}" style="display:grid;gap:8px">
+      <div class="two"><label>Nº do ticket<input id="ltNum" value="${esc(x.ticket||"")}" placeholder="ex.: 125847"></label><label>Kg<input id="ltKg" type="number" inputmode="numeric" min="0" value="${+x.carga}"></label></div>
+      <label>Fase<select id="ltFase"><option value="">Sem fase</option>${fases.map(f=>`<option ${x.fase===f?"selected":""}>${esc(f)}</option>`).join("")}</select></label>
+      <div class="cfg-actions"><button class="btn" type="submit">Salvar</button><button class="btn ghost" type="button" data-lt="cancel">Cancelar</button><button class="sbtn danger" type="button" data-lt="del" data-i="${i}">Excluir carga</button></div></form></td></tr>`;
+    return `<tr><td>${x.ticket?esc(x.ticket):"–"}${x.fase?`<br><small style="color:var(--muted)">${esc(x.fase)}</small>`:""}</td><td>${nf(+x.carga)}</td><td>${dt(i).toLocaleDateString("pt-BR")}</td><td class="no-print"><button type="button" class="sbtn" data-lt="edit" data-i="${i}">Corrigir</button></td></tr>`};
+  const tot=ls.reduce((t,i)=>t+(+d.dias[i].carga||0),0)+(+d.ini||0);
+  return `<div class="tbl"><table class="tkl"><thead><tr><th>Ticket</th><th>Kg</th><th>Data</th><th class="no-print"></th></tr></thead><tbody>
+    ${d.ini>0?`<tr><td>– <small style="color:var(--muted)">(carga do alojamento)</small></td><td>${nf(d.ini)}</td><td>${a0.toLocaleDateString("pt-BR")}</td><td class="no-print"></td></tr>`:""}${ls.map(linha).join("")}
+    <tr class="tot" style="font-weight:700"><td>Total</td><td>${nf(tot)}</td><td></td><td class="no-print"></td></tr></tbody></table></div>
+    <p class="sub no-print" style="font-size:.85rem">Ao mudar os kg de uma carga, a ração recebida e a consumida do lote mudam junto, e a conversão é recalculada.</p>`;
+}
+function ltSalvar(r,i,novo){
+  const g=GALPOES[cur];if(!r.det)r.det=JSON.parse(JSON.stringify(detDe(r)));
+  const x=r.det.dias[i],dKg=(novo?+novo.carga||0:0)-(+x.carga||0);
+  if(novo){x.carga=+novo.carga||0;if(novo.ticket)x.ticket=novo.ticket;else delete x.ticket;if(novo.fase)x.fase=novo.fase;else delete x.fase}
+  else{delete x.carga;delete x.ticket;delete x.fase}
+  if(dKg&&!normalizaLote(r)){if(r.racaoRecebida!=null)r.racaoRecebida+=dKg;r.racao=Math.max(0,(r.racao||0)+dKg);const kg=r.kg||r.aves*r.peso;
+    r.conv=r.racao>0&&kg>0?r.racao/kg:null;r.iep=r.conv?r.viab*r.peso/(r.idade*r.conv)*100:null;}
+  r.editado={ts:Date.now(),por:quem()};ltEdit=null;renderAll();renderLoteDet(loteNum);
+  toast(novo?(dKg?`Ticket corrigido. Ração do lote ${dKg>0?"+":"−"}${nf(Math.abs(dKg))} kg; conversão ${r.conv?nf(r.conv,3):"–"}.`:"Ticket corrigido."):`Carga excluída. Conversão ${r.conv?nf(r.conv,3):"–"}.`);
+}
+function leRacTxt(){const g=GALPOES[cur],r=(g.hist||[]).find(x=>x.lote===loteNum);if(!r||!$("leRac"))return;const sb=+$("leSobra").value||0,rac=Math.max(0,r.racao+(r.sobra||0)-sb);
+  $("leRac").innerHTML=`Ração consumida passa de ${nf(Math.round(r.racao))} kg para <b>${nf(Math.round(rac))} kg</b>.`}
+$("loteDet").addEventListener("click",e=>{
+  if(e.target.id==="leAbrir"){if(bloqueado){toast(msgBloq());return}$("leForm").hidden=false;e.target.hidden=true;leRacTxt()}
+  if(e.target.id==="leCancel"){$("leForm").hidden=true;$("leAbrir").hidden=false}
+});
+$("loteDet").addEventListener("input",e=>{if(e.target.id==="leSobra")leRacTxt()});
+$("loteDet").addEventListener("click",e=>{
+  const b=e.target.closest("[data-lt]");if(!b)return;if(bloqueado){toast(msgBloq());return}
+  const r=(GALPOES[cur].hist||[]).find(x=>x.lote===loteNum);if(!r)return;
+  if(b.dataset.lt==="edit"){ltEdit=+b.dataset.i;$("ltTk").innerHTML=tkLoteHtml(r);setTimeout(()=>$("ltNum")&&$("ltNum").focus(),0)}
+  else if(b.dataset.lt==="cancel"){ltEdit=null;$("ltTk").innerHTML=tkLoteHtml(r)}
+  else if(b.dataset.lt==="del"){if(!b.classList.contains("confirm")){b.classList.add("confirm");b.textContent="Confirmar exclusão";return}ltSalvar(r,+b.dataset.i,null)}
+});
+$("loteDet").addEventListener("submit",e=>{
+  e.preventDefault();if(bloqueado){toast(msgBloq());return}
+  const g=GALPOES[cur],r=(g.hist||[]).find(x=>x.lote===loteNum);if(!r)return;
+  if(e.target.id==="ltForm"){const kg=Math.round(+$("ltKg").value);if(!(kg>0)){toast("Informe os kg da carga, ou use Excluir carga.");return}
+    ltSalvar(r,+e.target.dataset.i,{carga:kg,ticket:$("ltNum").value.trim(),fase:$("ltFase").value});return}
+  const v=id=>$(id).value===""?null:+$(id).value;
+  const aloj=v("leAloj"),aves=v("leAves"),mort=v("leMort"),elim=v("leElim"),sobra=v("leSobra")||0,valor=v("leValor")||0,data=$("leData").value;let peso=v("lePeso");
+  if(peso>50)peso/=1000;
+  if(!(aloj>0&&aves>0&&peso>=0.3)){toast("Confira aves alojadas, carregadas e peso.");return}
+  if(aves>aloj){toast("As aves carregadas não podem passar das alojadas.");return}
+  const idade=Math.round((new Date(data+"T00:00:00")-new Date(r.alojamento+"T00:00:00"))/864e5);if(!(idade>0)){toast("Confira a data do abate.");return}
+  const dA=aloj-r.alojadas,dM=((mort||0)+(elim||0))-((r.mortT||0)+(r.elimT||0)),racao=Math.max(0,r.racao+(r.sobra||0)-sobra),kg=aves*peso;
+  (r.pesagens||[]).forEach(p=>{const vo=p.viab*r.alojadas/100,vn=Math.max(1,vo+dA-dM);if(p.conv)p.conv=p.conv*vo/vn;p.viab=vn/aloj*100});
+  const conv=racao>0?racao/kg:null,viab=aves/aloj*100;
+  Object.assign(r,{alojadas:aloj,aves,mortT:mort,elimT:elim,peso,sobra,valor,abate:data,idade,racao,kg,conv,viab,iep:conv?viab*peso/(idade*conv)*100:null,
+    gmd:(peso*1000-(r.peso0||44))/idade,lucro:valor+(r.cama||0)-(r.gastos||0),editado:{ts:Date.now(),por:quem()}});normalizaLote(r);
+  renderAll();renderLoteDet(loteNum);toast(`Lote ${r.lote} corrigido. Conversão ${r.conv?nf(r.conv,3):"–"}, viabilidade ${nf(viab,2)}%.`);
+});
 function renderLoteDet(num){
   atualizaCamaHist(GALPOES[cur]);
   const h=GALPOES[cur].hist||[],idx=h.findIndex(x=>x.lote===num);if(idx<0)return false;
@@ -1178,13 +1600,26 @@ function renderLoteDet(num){
     <h3>Produção</h3>
     ${dl([["Aves alojadas",nf(r.alojadas)],["Aves carregadas",nf(r.aves)],["Mortalidade",r.mortT!=null?`${nf(r.mortT)} aves (${nf(mortPct,2)}%)`:"–"],["Eliminação",r.elimT!=null?`${nf(r.elimT)} aves (${nf(r.elimT/r.alojadas*100,2)}%)`:"–"],["Idade de abate",r.idade+" dias"],["Peso vivo total",nf(kgv)+" kg"],...(r.racaoRecebida!=null?[["Ração recebida (tickets)",nf(r.racaoRecebida)+" kg"]]:[]),...(r.racaoTransf?[["Transferências de ração",(r.racaoTransf>0?"+":"−")+nf(Math.abs(r.racaoTransf))+" kg"]]:[]),["Ração consumida",nf(r.racao)+" kg"],["Ração por ave carregada",nf(r.racao/r.aves,2)+" kg"],["Sobra recolhida",r.sobra!=null?nf(r.sobra)+" kg":"–"],["Água consumida",r.aguaT?nf(r.aguaT)+" litros":"–"],["Relação água : ração",r.relAgua?nf(r.relAgua,2)+" L/kg":"–"]])}
     ${pes?`<h3>Pesagens</h3><div class="tbl"><table><thead><tr><th>Idade</th><th>Peso</th><th>Padrão</th><th>Diferença</th><th>Conversão</th><th>Viabilidade</th></tr></thead><tbody>${pes}</tbody></table></div>`:""}
+    <h3>Tickets de ração do lote</h3>
+    <div id="ltTk">${tkLoteHtml(r)}</div>
     <h3>Financeiro</h3>
     ${dl([["Valor recebido da integração",brl(r.valor)],["Venda de cama de frango",brl(r.cama||0)],["Receita total",brl((r.valor||0)+(r.cama||0))],["Gastos do lote",brl(r.gastos)],["Lucro",`<span style="color:var(${r.lucro<0?"--alert":"--ok"})">${brl(r.lucro)}</span>`],["Lucro por ave alojada",brl(lpa)],["Custo por ave alojada",brl(r.gastos/r.alojadas)],["Custo por kg vivo",brl(r.gastos/kgv)],["Receita por kg vivo",brl(r.valor/kgv)]])}
     ${cats.length?`<h3>Gastos por categoria</h3>${dl(cats.map(([c,v])=>[c,`${brl(v)} (${nf(v/r.gastos*100)}%)`]))}`:""}
-    ${r.mortT==null?`<p class="sub" style="font-size:.85rem">Este lote foi encerrado antes desta versão do app, por isso alguns dados aparecem como "–".</p>`:""}`;
+    ${r.mortT==null?`<p class="sub" style="font-size:.85rem">Este lote foi encerrado antes desta versão do app, por isso alguns dados aparecem como "–".</p>`:""}
+    ${r.editado?`<p class="sub" style="font-size:.85rem">Dados corrigidos em ${new Date(r.editado.ts).toLocaleDateString("pt-BR")}${MOSTRA_POR&&r.editado.por?` por ${esc(r.editado.por)}`:""}.</p>`:""}
+    <div class="no-print" style="margin-top:16px"><button class="btn ghost" type="button" id="leAbrir">Corrigir dados do lote</button>
+    <form id="leForm" class="abate-box" hidden style="margin-top:12px">
+      <p class="sub" style="margin:0">Corrija o que a integradora informou depois do encerramento. Conversão, viabilidade, IEP, ganho por dia e lucro são recalculados.</p>
+      <div class="two"><label>Aves alojadas<input id="leAloj" type="number" inputmode="numeric" min="1" value="${r.alojadas}"></label><label>Aves carregadas<input id="leAves" type="number" inputmode="numeric" min="1" value="${r.aves}"></label></div>
+      <div class="two"><label>Mortalidade total<input id="leMort" type="number" inputmode="numeric" min="0" value="${r.mortT!=null?r.mortT:""}"></label><label>Eliminação total<input id="leElim" type="number" inputmode="numeric" min="0" value="${r.elimT!=null?r.elimT:""}"></label></div>
+      <div class="two"><label>Peso médio (kg)<input id="lePeso" type="number" inputmode="decimal" step="0.001" min="0.3" value="${r.peso}"></label><label>Sobra recolhida (kg)<input id="leSobra" type="number" inputmode="numeric" min="0" value="${r.sobra||0}"></label></div>
+      <div class="two"><label>Valor da integração (R$)<input id="leValor" type="number" inputmode="decimal" step="0.01" min="0" value="${r.valor||0}"></label><label>Data do abate<input id="leData" type="date" value="${r.abate}"></label></div>
+      <p class="sub" id="leRac" style="margin:0;font-size:.88rem"></p>
+      <div class="cfg-actions"><button class="btn" type="submit">Salvar correção</button><button class="btn ghost" type="button" id="leCancel">Cancelar</button></div>
+    </form></div>`;
   return true;
 }
-function abreLote(num,de){if(renderLoteDet(num)){loteVolta=de;showTab("lote")}}
+function abreLote(num,de){const gi=ARQ?null:cur;if(gi==null)return;const rod=fazRodadas(),ri=rod.findIndex(R=>R.lotes.some(r=>r.gi===gi&&r.lote===num));if(ri>=0)entrarArquivo(ri,gi)}
 $("histTec").addEventListener("click",e=>{const b=e.target.closest("[data-lote]");if(b)abreLote(+b.dataset.lote,"relatorio")});
 $("histFin").addEventListener("click",e=>{const b=e.target.closest("[data-lote]");if(b)abreLote(+b.dataset.lote,"financeiro")});
 $("loteVoltar").addEventListener("click",()=>showTab(loteVolta));
@@ -1359,7 +1794,7 @@ function renderCortes(){
     h+=`<div class="corte-box ${tipo==="falta"?"falta":""}"><h3>Ração cortada em ${fmt(c.ts)}</h3><div class="big">${big}</div><p>Consumo encerrado há ${hs<48?nf(hs,0)+" horas":nf(hs/24,1)+" dias"}. ${exp}${MOSTRA_POR&&c.por?` Registrado por ${esc(c.por)}.`:""}</p>
       <div class="cfg-actions"><button class="btn" type="button" data-rc="ajuste">Confirmar sobra</button><button class="sbtn" type="button" data-rc="volta">Voltar a ração</button><button class="sbtn danger" type="button" data-rc="del">Desfazer corte</button></div></div>`}
   if(hist.length)h+=`<div class="sub" style="margin:0 0 2px;font-weight:600">Cortes anteriores</div>`+hist.slice(0,4).map(x=>`<div class="ajrow"><div><b>${fmt(x.ts)} até ${fmt(x.volta)}</b><span>${nf((x.volta-x.ts)/36e5,1)} horas sem ração (abate parcial)</span></div><button type="button" class="sbtn danger" data-rcdel="${x.ts}">Excluir</button></div>`).join("");
-  box.innerHTML=h;$("rcAbrir").hidden=!!c||!$("rcForm").hidden;
+  box.innerHTML=h;$("rcAbrir").hidden=!!c||!$("rcForm").hidden||!!(L.saida&&L.saida.data);
 }
 let rcModo="corte";
 function abreRc(modo){if(bloqueado){toast(msgBloq());return}rcModo=modo;const agora=new Date();
@@ -1511,9 +1946,19 @@ function renderObs(){
   const itens=[];(S.dias||[]).forEach((d,i)=>{if(d.obs&&d.obs.trim())itens.push({dia:i+1,txt:d.obs.trim()})});
   $("repObs").innerHTML=itens.length?itens.map(x=>`<div class="oc"><p><b>Dia ${x.dia}, ${dateAt(x.dia)}:</b> "${esc(x.txt)}"</p><ul>${comentaObs(x.txt,x.dia).map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div>`).join("")+'<p class="sub" style="font-size:.85rem">Comentários técnicos gerados pelo app a partir das observações e dos números do lote. Não substituem a avaliação do veterinário.</p>':'<p class="sub">Nenhuma observação lançada neste lote. Use o campo Observação no lançamento do dia para registrar o que viu no galpão: manejo, aparência do lote, tratamentos, visitas técnicas ou qualquer ocorrência.</p>';
 }
-const loteAtualNum=g=>((g.hist||[]).reduce((m,h)=>Math.max(m,h.lote||0),0))+1;
+const loteAtualNum=g=>g.arqRef?g.arqRef.lote:((g.hist||[]).reduce((m,h)=>Math.max(m,h.lote||0),0))+1;
 const camaDoLote=(g,n)=>(g.camas||[]).filter(c=>c.lote===n).reduce((a,c)=>a+c.kg*c.rpk,0);
-function atualizaCamaHist(g){(g.hist||[]).forEach(r=>{r.cama=camaDoLote(g,r.lote);if(r.valor!=null&&!Number.isNaN(r.valor))r.lucro=(r.valor||0)+r.cama-(r.gastos||0)})}
+/* Ração do lote encerrado sempre pelo balanço: tickets (detalhes guardados) ± transferências − sobra */
+function normalizaLote(r){
+  const d=detDe(r);if(!d)return false;
+  if(r.racaoTransf==null&&d.recup)return false;
+  const rec=(+d.ini||0)+(d.dias||[]).reduce((a,x)=>a+(+x.carga||0),0),tf=r.racaoTransf!=null?r.racaoTransf:(d.transf||[]).reduce((a,t)=>a+(+t.kg||0),0);
+  const racao=Math.max(0,rec+tf-(+r.sobra||0)),kg=r.kg||r.aves*r.peso;
+  r.racaoRecebida=rec;r.racaoTransf=tf;
+  if(Math.abs(racao-(r.racao||0))>0.5){r.racao=racao;r.conv=racao>0&&kg>0?racao/kg:null;r.iep=r.conv?r.viab*r.peso/(r.idade*r.conv)*100:null}
+  return true;
+}
+function atualizaCamaHist(g){(g.hist||[]).forEach(r=>{normalizaLote(r);r.cama=camaDoLote(g,r.lote);if(r.valor!=null&&!Number.isNaN(r.valor))r.lucro=(r.valor||0)+r.cama-(r.gastos||0)})}
 function opcoesLoteCama(){
   const g=GALPOES[cur],atual=loteAtualNum(g),hs=[...(g.hist||[])].reverse();
   const padrao=(S.idade===0&&hs.length)?hs[0].lote:atual;
@@ -1603,7 +2048,7 @@ const pesoEstimado=d=>{const u=ultimaPesagem();const p=S.pesos[u];if(!p)return p
 let peDiaAberto=false;
 function renderPesoEst(){
   const box=$("pesoEst");if(!box)return;
-  const u=ultimaPesagem(),hoje=idadeHoje(L),ab=idadeAbate(),ini=Math.max(u+1,1),fim=Math.max(ab,hoje+7,u+7);
+  const u=ultimaPesagem(),hoje=idadeHoje(L),ab=idadeAbate(),ini=Math.max(u+1,1),sdP=idadeSaida(L),fim=sdP!=null?Math.max(sdP,u+1):Math.max(ab,hoje+7,u+7);
   if(!S.pesos[u]){box.innerHTML="";return}
   const ratio=(S.pesos[u]/padraoExt(u)-1)*100,ph=pesoEstimado(hoje);
   const dataDe=d=>{const t=new Date(L.alojamento);t.setDate(t.getDate()+d);return t.toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digit"})};
@@ -1612,7 +2057,7 @@ function renderPesoEst(){
   let linhas="";for(let d=ini;d<=fim;d++){const e=pesoEstimado(d),pd=padraoExt(d),g=d>0?e-pesoEstimado(d-1):0;
     linhas+=`<tr${d===hoje?' style="font-weight:700;background:var(--surface)"':""}><td>${d}</td><td>${d===hoje?"hoje":d===ab?"abate":dataDe(d)}</td><td>${nf(e/1000,3)}</td><td>${nf(pd/1000,3)}</td><td>${nf(g)}</td></tr>`}
   box.innerHTML=`<div class="cn"><h3 style="margin:4px 0 6px">Peso estimado</h3>
-  <div class="kpis">${kpi(`Hoje, dia ${hoje}`,nf(ph/1000,3)+" kg",`padrão ${nf(padraoExt(hoje)/1000,3)} kg`)}${kpi(`No abate, dia ${ab}`,nf(pesoEstimado(ab)/1000,3)+" kg",`padrão ${nf(padraoExt(ab)/1000,3)} kg`)}${kpi("Base da estimativa",`${nf(S.pesos[u])} g aos ${u} dias`,`${ratio>=0?"+":""}${nf(ratio,1)}% do padrão${prox?`; próxima pesagem: dia ${prox}`:""}`)}</div>
+  <div class="kpis">${kpi(sdP!=null?`Na saída, dia ${hoje}`:`Hoje, dia ${hoje}`,nf(ph/1000,3)+" kg",`padrão ${nf(padraoExt(hoje)/1000,3)} kg`)}${sdP!=null?"":kpi(`No abate, dia ${ab}`,nf(pesoEstimado(ab)/1000,3)+" kg",`padrão ${nf(padraoExt(ab)/1000,3)} kg`)}${kpi("Base da estimativa",`${nf(S.pesos[u])} g aos ${u} dias`,`${ratio>=0?"+":""}${nf(ratio,1)}% do padrão${prox?`; próxima pesagem: dia ${prox}`:""}`)}</div>
   <button class="btn" type="button" id="peDiaBtn" style="width:100%;margin:8px 0 12px">${peDiaAberto?"Esconder peso estimado dia a dia":"Ver peso estimado dia a dia"}</button>
   <div id="peDia"${peDiaAberto?"":" hidden"}><div class="tbl"><table class="pe"><thead><tr><th>Dia</th><th>Data</th><th>Estimado</th><th>Padrão</th><th>Ganho</th></tr></thead><tbody>${linhas}</tbody></table></div>
   <p class="sub" style="font-size:.82rem">Peso em kg; ganho em gramas por dia. A estimativa segue a curva da ${esc(L.linhagem)} mantendo a diferença da última pesagem. A cada nova pesagem lançada, todas as previsões são corrigidas.</p></div></div>`;
@@ -1622,7 +2067,7 @@ function renderPesoEst(){
 function renderGalpaoSel(){
   $("galpaoSel").innerHTML=GALPOES.map((g,i)=>`<option value="${i}"${i===cur?" selected":""}>${g.L.galpao}</option>`).join("");
 }
-function renderAll(){renderGalpaoSel();renderHoje();renderRelatorio();renderLancar();renderFinanceiro();renderHist();renderTickets();renderFases();renderObs();renderCama();save()}
+function renderAll(){if(ARQ)sincronizaArquivo();renderArqBar();renderGalpaoSel();renderHoje();renderRelatorio();renderLancar();renderFinanceiro();renderHist();renderTickets();renderFases();renderObs();renderCama();save()}
 
 function showTab(tab){
   document.querySelectorAll("nav button").forEach(x=>x.setAttribute("aria-selected",x.dataset.tab===tab));
@@ -1700,6 +2145,8 @@ $("encOpen").addEventListener("click",()=>{
   const g=GALPOES[cfgIdx];
   $("eData").value=isoDate(new Date());$("eAves").value=g.L.alojadas-g.S.mort.reduce((a,b)=>a+b,0)-(g.S.elim||[]).reduce((a,b)=>a+b,0);
   $("ePeso").value=g.L.pesoInteg&&g.L.pesoInteg.kg?g.L.pesoInteg.kg:"";if(g.L.pesoInteg&&g.L.pesoInteg.aves)$("eAves").value=g.L.pesoInteg.aves;if(g.L.pesoInteg&&g.L.pesoInteg.data)$("eData").value=g.L.pesoInteg.data;$("eSobra").value=Math.max(0,Math.round(estoqueAgoraDe(g).kg/10)*10);$("eValor").value="";
+  {const f=g.L.fechInteg,sa=g.L.saida;if(sa&&sa.data){$("eData").value=sa.data;if(sa.aves)$("eAves").value=sa.aves}
+   if(f){if(f.data)$("eData").value=f.data;if(f.aves)$("eAves").value=f.aves;if(f.peso)$("ePeso").value=f.peso;if(f.sobra!=null)$("eSobra").value=f.sobra;if(f.valor!=null)$("eValor").value=f.valor}}
   $("encForm").hidden=false;$("encOpen").hidden=true;encCama();if(GALPOES[cfgIdx]&&GALPOES[cfgIdx].L.abatePrev&&!$("eData").value)$("eData").value=GALPOES[cfgIdx].L.abatePrev;$("ePeso").focus();
 });
 function eRacTxt(){const g=GALPOES[cfgIdx];if(!g||!$("eRacTxt"))return;const b=balancoRacao(g,$("eSobra").value);
@@ -1732,10 +2179,11 @@ $("encForm").addEventListener("submit",e=>{
     return {d,peso:p,padrao:Math.round(padTab(pad,d)),conv:r&&viv>0?r/(viv*p/1000):null,viab:viv/g.L.alojadas*100};
   });
   g.hist.push({lote:n,galpao:g.L.galpao,linhagem:g.L.linhagem,alojamento:isoDate(g.L.alojamento),abate:isoDate(ab),alojadas:g.L.alojadas,aves,idade,peso,racao,conv,viab,iep:iepF,gastos,valor,lucro,
-    mortT,elimT,sobra,kg,racaoRecebida:bal.recebida,racaoTransf:bal.tf,gmd:(peso*1000-(g.S.pesos[0]||44))/idade,aguaT:aguaT||null,relAgua:racaoAg?aguaT/racaoAg:null,gastosCat,pesagens,peso0:g.S.pesos[0]||null});
+    mortT,elimT,sobra,kg,racaoRecebida:bal.recebida,racaoTransf:bal.tf,gmd:(peso*1000-(g.S.pesos[0]||44))/idade,aguaT:aguaT||null,relAgua:racaoAg?aguaT/racaoAg:null,gastosCat,pesagens,peso0:g.S.pesos[0]||null,
+    fechInteg:g.L.fechInteg||null,arq:{L:{...g.L,alojamento:isoDate(g.L.alojamento),saida:undefined,fechInteg:undefined,pesoInteg:undefined},S:JSON.parse(JSON.stringify(sMin(g.S))),SILO:{...g.SILO}}});
   const hUlt=g.S.hidroUlt!=null?g.S.hidroUlt:(g.S.hidroInicial!=null?g.S.hidroInicial:null);
   g.S={idade:0,pesos:{0:g.S.pesos[0]},racaoAt:{},racaoTotal:0,mort:[],consumos:[],estoque:0,gastos:[],dias:[],estoqueInicial:0,ajustes:[],hidroInicial:hUlt,agua:[],hidroUlt:hUlt};
-  delete g.L.abatePrev;delete g.L.abateFonte;delete g.L.corte;delete g.L.pesoInteg;
+  delete g.L.abatePrev;delete g.L.abateFonte;delete g.L.corte;delete g.L.pesoInteg;delete g.L.saida;delete g.L.fechInteg;
   g.L.alojamento=(()=>{const t=new Date();return new Date(t.getFullYear(),t.getMonth(),t.getDate())})();
   useGalpao(cur);fillCfg(cfgIdx);renderAll();
   $("cfgEditing").scrollIntoView({behavior:"smooth",block:"start"});
@@ -1800,7 +2248,7 @@ $("finList").addEventListener("click",e=>{
   if(bloqueado){toast(msgBloq());return}
   S.gastos=S.gastos.filter(g=>g.id!==+b.dataset.id);renderFinanceiro();toast("Gasto excluído");
 });
-$("printBtn").addEventListener("click",()=>{const n=(L.galpao||"galpao").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-");gerarPDF($("tab-relatorio"),`relatorio-${n}-${isoD(new Date())}.pdf`,`${G.granja||"Granja"}: relatório do ${L.galpao}`,["#ticketsSec","#zooSec"])});
+$("printBtn").addEventListener("click",()=>{const n=(L.galpao||"galpao").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-");gerarPDF($("relGalpao"),`relatorio-${n}-${isoD(new Date())}.pdf`,`${G.granja||"Granja"}: relatório do ${L.galpao}`,["#ticketsSec","#zooSec","#fazSec"])});
 let bloqueado=false;
 const msgBloq=()=>`Acesso vencido. Para renovar, fale com ${CLIENTE.contato}.`;
 let tt;function toast(t){const el=$("toast");el.textContent=t;el.classList.add("show");clearTimeout(tt);tt=setTimeout(()=>el.classList.remove("show"),3200)}
